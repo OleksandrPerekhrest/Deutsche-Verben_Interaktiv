@@ -1,0 +1,16 @@
+{
+  "name": "Дієслова німецької мови",
+  "short_name": "Verben",
+  "description": "Таблиця німецьких дієслів з озвученням, відмінюванням і тренуваннями",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5ff",
+  "theme_color": "#2346d6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

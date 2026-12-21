@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2346d6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Verben">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script src="config.js"></script>
+<title>Дієслова німецької мови</title>
+<meta name="claude:search" content="Кольорова інтерактивна таблиця неправильних дієслів німецької мови з перекладом українською: сильні, допоміжні, модальні та дієслова мішаної відміни, з пошуком, озвученням, повним відмінюванням і керуванням дієслів. Учні вибирають дієслова й тренуються картками, заучуванням, тестом, блоками, підбором пар і грою з кристалами; учитель редагує дієслова, створює набори та бачить журнал занять учнів.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#f3f5ff;--card:#fff;--ink:#141a33;--mut:#5b6385;--line:#e1e5f4;--soft:#eef1fb;
+--brand:#2346d6;--brand-ink:#fff;
+--strong:#2f62f5;--aux:#e88200;--modal:#0b9a95;--mixed:#c92c86;
+--praes:#e4f6ee;--praes-i:#0b7a50;--prt:#fff1dd;--prt-i:#a35600;--perf:#ffe7f2;--perf-i:#ad1d68;
+--k1:#e8efff;--k1-i:#2347c4;--k2:#f0e8ff;--k2-i:#6630c9;--imp:#ffe9e9;--imp-i:#c42525;
+--bad:#e0283a;--badbg:#ffe1e4;--good:#109c56;--goodbg:#dbf6e7}
+:root[data-theme=dark]{color-scheme:dark;
+--bg:#0e1120;--card:#171b2f;--ink:#eef1ff;--mut:#a3abcf;--line:#2a3050;--soft:#1e2340;--brand:#2a47c9;
+--praes:#11302a;--praes-i:#6be3b0;--prt:#33240f;--prt-i:#ffbe6a;--perf:#3a1530;--perf-i:#ff8fc8;
+--k1:#16234a;--k1-i:#a2b8ff;--k2:#291c47;--k2-i:#c7a9ff;--imp:#3d1719;--imp-i:#ff9d9d;
+--badbg:#4a1219;--goodbg:#0f3a25;--bad:#ff5466;--good:#3ddc8a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+--bg:#0e1120;--card:#171b2f;--ink:#eef1ff;--mut:#a3abcf;--line:#2a3050;--soft:#1e2340;--brand:#2a47c9;
+--praes:#11302a;--praes-i:#6be3b0;--prt:#33240f;--prt-i:#ffbe6a;--perf:#3a1530;--perf-i:#ff8fc8;
+--k1:#16234a;--k1-i:#a2b8ff;--k2:#291c47;--k2-i:#c7a9ff;--imp:#3d1719;--imp-i:#ff9d9d;
+--badbg:#4a1219;--goodbg:#0f3a25;--bad:#ff5466;--good:#3ddc8a}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #ffb700;outline-offset:2px}
+h1,h2,h3{line-height:1.1;margin:0}
+[hidden]{display:none!important}
+.wrap{max-width:1320px;margin:0 auto;padding:0 16px}
+
+/* top */
+header.top{background:var(--brand);color:#fff;position:relative;overflow:hidden}
+header.top::after{content:"";position:absolute;right:-60px;top:-80px;width:340px;height:340px;border-radius:50%;
+ background:conic-gradient(from 200deg,var(--strong),var(--aux),var(--modal),var(--mixed),var(--strong));opacity:.35;filter:blur(2px);pointer-events:none}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0 8px;position:relative;z-index:1}
+.brand{display:flex;flex-direction:column;margin-right:auto}
+.brand b{font-size:clamp(26px,4vw,40px);font-weight:800;letter-spacing:-.5px}
+.brand span{opacity:.85;font-size:15px}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap}
+nav.tabs a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;font-weight:600;background:rgba(255,255,255,.12);min-height:44px;display:inline-flex;align-items:center}
+nav.tabs a.on{background:#fff;color:var(--brand)}
+.who{background:rgba(0,0,0,.22);border:0;color:#fff;border-radius:999px;padding:10px 14px;min-height:44px;font-weight:500}
+.hero{position:relative;z-index:1;padding:6px 0 18px}
+.search{position:relative;max-width:760px}
+.search input{width:100%;font-size:18px;padding:15px 18px 15px 50px;border-radius:16px;border:0;background:#fff;color:#141a33;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:#5b6385}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:2px solid transparent;border-radius:999px;padding:8px 14px;font-weight:600;background:var(--soft);color:var(--ink);min-height:40px}
+.hero .chip{background:rgba(255,255,255,.14);color:#fff}
+.hero .chip.on{background:#fff;color:var(--brand)}
+.chip i{font-style:normal;display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:0}
+.chip.on{border-color:currentColor}
+.chip small{opacity:.75;margin-left:4px}
+
+/* selection bar */
+.selbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(20,26,51,.06)}
+.selbar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.selbar .n{font-weight:700;color:var(--brand)}
+:root[data-theme=dark] .selbar .n{color:#9fb2ff}
+.btn{border:0;border-radius:12px;padding:10px 16px;font-weight:600;min-height:44px;background:var(--soft);color:var(--ink)}
+.btn.p{background:var(--brand);color:#fff}
+.btn.g{background:transparent;border:2px solid var(--line)}
+.btn.good{background:var(--good);color:#fff}
+.btn.bad{background:var(--bad);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.legend{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-left:auto}
+
+/* table */
+main{padding:18px 0 60px}
+.tablecard{background:var(--card);border-radius:18px;box-shadow:0 4px 22px rgba(20,26,51,.07);overflow:hidden}
+table.vt{width:100%;border-collapse:collapse}
+.vt th{position:sticky;top:60px;z-index:3;text-align:left;font-size:13px;font-weight:700;padding:10px 8px;background:var(--card);border-bottom:2px solid var(--line);white-space:nowrap}
+.vt th small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.vt td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle;font-size:15px}
+.vt tr.r:hover td{background-image:linear-gradient(rgba(35,70,214,.04),rgba(35,70,214,.04))}
+.vt .c-praes{background:var(--praes)}.vt .c-praes .f{color:var(--praes-i)}
+.vt .c-prt{background:var(--prt)}.vt .c-prt .f{color:var(--prt-i)}
+.vt .c-perf{background:var(--perf)}.vt .c-perf .f{color:var(--perf-i)}
+.vt .c-k1{background:var(--k1)}.vt .c-k1 .f{color:var(--k1-i)}
+.vt .c-k2{background:var(--k2)}.vt .c-k2 .f{color:var(--k2-i)}
+.vt .c-imp{background:var(--imp)}.vt .c-imp .f{color:var(--imp-i)}
+.vt th.c-praes{color:var(--praes-i)}.vt th.c-prt{color:var(--prt-i)}.vt th.c-perf{color:var(--perf-i)}.vt th.c-k1{color:var(--k1-i)}.vt th.c-k2{color:var(--k2-i)}.vt th.c-imp{color:var(--imp-i)}
+.f{font-weight:600}
+.f small{display:block;font-weight:400;font-size:12px;opacity:.8}
+.vt td.ck{width:44px;text-align:center}
+.vt input[type=checkbox]{width:22px;height:22px;accent-color:var(--brand);cursor:pointer}
+.infb{background:none;border:0;padding:4px 2px;font-weight:700;font-size:17px;text-align:left;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent)}
+tbody.g-strong .infb{color:var(--strong)}tbody.g-aux .infb{color:var(--aux)}tbody.g-modal .infb{color:var(--modal)}tbody.g-mixed .infb{color:var(--mixed)}
+:root[data-theme=dark] tbody.g-strong .infb{color:#86a6ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) tbody.g-strong .infb{color:#86a6ff}}
+.say{border:0;background:transparent;color:inherit;opacity:.65;width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;vertical-align:middle;padding:0;flex:none}
+.say:hover{opacity:1;background:rgba(127,127,127,.15)}
+.say svg{width:19px;height:19px}
+.say.big{width:44px;height:44px;opacity:.9}.say.big svg{width:26px;height:26px}
+.edb{border:0;background:var(--soft);border-radius:8px;width:32px;height:32px;margin-left:2px}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;background:var(--soft);color:var(--mut);vertical-align:middle;margin-left:4px}
+tr.gh td{color:#fff;font-weight:700;font-size:18px;padding:14px 12px;position:relative}
+tbody.g-strong tr.gh td{background:var(--strong)}tbody.g-aux tr.gh td{background:var(--aux)}tbody.g-modal tr.gh td{background:var(--modal)}tbody.g-mixed tr.gh td{background:var(--mixed)}
+tr.gh small{font-weight:400;opacity:.85;margin-left:6px;font-size:14px}
+tr.gh button{float:right;border:0;background:rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+.empty{padding:40px;text-align:center;color:var(--mut)}
+@media (max-width:820px){
+ .vt thead{display:none}
+ .vt,.vt tbody,.vt tr,.vt td{display:block}
+ .vt tr.r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;padding:12px;border-bottom:1px solid var(--line);position:relative}
+ .vt td{border:0;padding:6px 8px;border-radius:10px}
+ .vt td.ck{position:absolute;right:6px;top:8px;width:auto;padding:4px}
+ .vt td.inf{grid-column:1/-1;padding-right:50px}
+ .vt td.uk{grid-column:1/-1;padding-top:0;color:var(--mut)}
+ .vt td.c-imp{grid-column:1/-1}
+ .vt td[data-l]:not(.inf):not(.uk)::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;opacity:.75}
+ tr.gh{display:block}
+ .vt td.c-praes,.vt td.c-prt,.vt td.c-perf,.vt td.c-k1,.vt td.c-k2,.vt td.c-imp{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
+ .vt td[data-l]:not(.inf):not(.uk)::before{width:100%}
+}
+
+/* dialog */
+dialog{border:0;border-radius:22px;padding:0;width:min(1000px,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--card);color:var(--ink);box-shadow:0 20px 70px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,14,35,.55)}
+dialog.sm{width:min(520px,calc(100vw - 24px))}
+@media (max-width:600px){dialog:not(.sm){width:100vw;max-width:100vw;height:100%;max-height:100%;border-radius:0;margin:0}}
+.dh{padding:20px 22px 18px;color:#fff;position:sticky;top:0;z-index:2;display:flex;gap:10px;align-items:flex-start}
+.dh h2{font-size:clamp(30px,5vw,44px);font-weight:800}
+.dh .uk{font-size:18px;opacity:.92}
+.dh .x{margin-left:auto;border:0;background:rgba(255,255,255,.2);color:#fff;width:44px;height:44px;border-radius:50%;font-size:22px;flex:none}
+.dh .say{color:#fff;opacity:.95}
+.db{padding:18px 22px 26px}
+.g-strong.dh{background:var(--strong)}.g-aux.dh{background:var(--aux)}.g-modal.dh{background:var(--modal)}.g-mixed.dh{background:var(--mixed)}
+.rek{border-radius:16px;padding:14px 16px;background:var(--soft);margin-bottom:16px;border-left:6px solid var(--mixed)}
+.rek h3{font-size:16px;margin-bottom:6px}
+.rek ul{margin:0;padding-left:0;list-style:none;display:grid;gap:8px}
+.rek li b{display:block;font-size:17px}
+.rek li span{color:var(--mut)}
+.keyforms{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.kf{border-radius:12px;padding:8px 12px;font-weight:600;display:flex;align-items:center;gap:4px}
+.kf small{display:block;font-weight:400;font-size:12px;opacity:.8}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.tc{border-radius:16px;padding:12px 12px 8px;background:var(--soft)}
+.tc h4{margin:0 0 2px;font-size:17px;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.tc .d{font-size:12px;color:var(--mut);margin-bottom:6px}
+.tc table{width:100%;border-collapse:collapse}
+.tc td{padding:3px 2px;font-size:15px}
+.tc td.p{color:var(--mut);width:78px;font-size:14px}
+.tc td.v{font-weight:600}
+.tc td:last-child{width:34px}
+.tc.praes{background:var(--praes)}.tc.praes h4,.tc.praes td.v{color:var(--praes-i)}
+.tc.prt{background:var(--prt)}.tc.prt h4,.tc.prt td.v{color:var(--prt-i)}
+.tc.perf,.tc.plusq{background:var(--perf)}.tc.perf h4,.tc.perf td.v,.tc.plusq h4,.tc.plusq td.v{color:var(--perf-i)}
+.tc.fut1,.tc.fut2,.tc.k1{background:var(--k1)}.tc.fut1 h4,.tc.fut1 td.v,.tc.fut2 h4,.tc.fut2 td.v,.tc.k1 h4,.tc.k1 td.v{color:var(--k1-i)}
+.tc.k2,.tc.k2v,.tc.wue{background:var(--k2)}.tc.k2 h4,.tc.k2 td.v,.tc.k2v h4,.tc.k2v td.v,.tc.wue h4,.tc.wue td.v{color:var(--k2-i)}
+.tc.imp{background:var(--imp)}.tc.imp h4,.tc.imp td.v{color:var(--imp-i)}
+.dfoot{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.form{display:grid;gap:12px;padding:20px 22px}
+.form label{display:grid;gap:4px;font-weight:600;font-size:14px}
+.form input,.form select,.form textarea{font-size:16px;padding:11px 12px;border-radius:10px;border:2px solid var(--line);background:var(--card);font-weight:400}
+.form .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.form .hint{font-size:13px;color:var(--mut);font-weight:400}
+.form h2{font-size:26px}
+
+/* training */
+.panel{background:var(--card);border-radius:18px;padding:18px;box-shadow:0 4px 22px rgba(20,26,51,.07);margin-bottom:16px}
+.panel h3{font-size:19px;margin-bottom:12px}
+.srcs{display:flex;flex-wrap:wrap;gap:8px}
+.src{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:10px 14px;text-align:left;min-height:44px}
+.src.on{border-color:var(--brand);background:var(--soft)}
+.src b{display:block}.src small{color:var(--mut)}
+.levels{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.lv{border:0;border-radius:14px;padding:10px 16px;font-weight:700;min-height:44px;background:var(--soft)}
+.lv.on{background:var(--ink);color:var(--card)}
+.lv small{display:block;font-weight:400;font-size:12px;opacity:.8}
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.mode{border:0;border-radius:18px;padding:18px;text-align:left;color:#fff;min-height:130px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:transform .15s}
+.mode:hover{transform:translateY(-3px)}
+.mode b{font-size:22px}
+.mode span{font-size:14px;opacity:.92}
+.mode svg{position:absolute;right:12px;top:12px;width:44px;height:44px;opacity:.9}
+.runbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.runbar b{font-size:22px}
+.runbar .sp{margin-left:auto;display:flex;align-items:center;gap:8px;color:var(--mut);font-size:14px}
+.prog{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:16px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--modal),var(--strong));border-radius:99px;transition:width .3s}
+.qcard{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 4px 22px rgba(20,26,51,.08);max-width:760px;margin:0 auto}
+.qsub{font-size:14px;font-weight:600;color:var(--mut);margin-bottom:6px}
+.qprompt{font-size:clamp(28px,6vw,42px);font-weight:800;display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:16px;line-height:1.1}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.opt{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;text-align:left;font-size:18px;font-weight:600;min-height:56px}
+.opt:hover:not(:disabled){border-color:var(--brand)}
+.opt .k{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--soft);font-size:13px;margin-right:8px;color:var(--mut)}
+.opt.good,.good-box{border-color:var(--good)!important;background:var(--goodbg)!important;color:var(--good)}
+.opt.bad,.bad-box{border-color:var(--bad)!important;background:var(--badbg)!important;color:var(--bad)}
+.inrow{display:flex;gap:8px;flex-wrap:wrap}
+.inrow input{flex:1 1 220px;font-size:20px;padding:13px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card)}
+.inrow input.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad);text-decoration:line-through}
+.inrow input.good{border-color:var(--good);background:var(--goodbg);color:var(--good)}
+.fb{margin-top:14px;font-size:17px;min-height:26px}
+.fb .r{color:var(--good);font-weight:700}
+.fb .w{color:var(--bad);font-weight:700}
+.umls{display:flex;gap:6px;margin-top:8px}
+.umls button{border:0;background:var(--soft);border-radius:10px;width:44px;height:40px;font-weight:600}
+.next{margin-top:14px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.stat{background:var(--soft);border-radius:12px;padding:6px 12px;font-size:14px}
+.stat b{font-size:18px;margin-right:4px}
+
+/* cards */
+.cardwrap{perspective:1200px;max-width:640px;margin:0 auto}
+.fcard{position:relative;height:min(360px,58vh);transform-style:preserve-3d;transition:transform .5s;cursor:pointer}
+.fcard.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 10px 34px rgba(20,26,51,.15)}
+.front{background:linear-gradient(135deg,var(--strong),#6a38e0);color:#fff}
+.front b{font-size:clamp(34px,8vw,54px);font-weight:800}
+.back{background:var(--card);transform:rotateY(180deg);gap:6px;overflow:auto}
+.back .uk{font-size:24px;font-weight:700}
+.back .fl{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.hint2{font-size:13px;opacity:.75;margin-top:10px}
+.cardnav{display:flex;justify-content:center;align-items:center;gap:12px;margin:16px 0}
+@media (prefers-reduced-motion:reduce){.fcard{transition:none}.mode{transition:none}}
+
+/* blocks */
+.slot{min-height:64px;border:3px dashed var(--line);border-radius:16px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.slot.good{border-style:solid;border-color:var(--good);background:var(--goodbg)}
+.slot.bad{border-style:solid;border-color:var(--bad);background:var(--badbg)}
+.blk{border:0;border-radius:12px;padding:10px 14px;font-size:20px;font-weight:700;color:#fff;min-height:48px;box-shadow:0 3px 0 rgba(0,0,0,.2)}
+.blk.used{visibility:hidden}
+.blk.sp{margin-left:14px}
+.bpool{display:flex;flex-wrap:wrap;gap:8px}
+
+/* match */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{border:2px solid var(--line);background:var(--card);border-radius:16px;min-height:90px;padding:10px;font-weight:700;font-size:17px;transition:transform .15s,opacity .3s}
+.tile.de{color:var(--strong)}
+.tile.sel{border-color:var(--brand);background:var(--soft);transform:scale(1.03)}
+.tile.bad{border-color:var(--bad);background:var(--badbg);color:var(--bad);animation:shake .35s}
+.tile.done{opacity:0;pointer-events:none}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+
+/* crystals */
+.arena{position:relative;height:min(62vh,560px);border-radius:22px;overflow:hidden;background:radial-gradient(circle at 50% 120%,#3d2a8a,#12143a 60%,#090a1f);touch-action:manipulation;user-select:none}
+.arena .qbar{position:absolute;left:0;right:0;top:0;padding:12px 14px;color:#fff;z-index:3;background:linear-gradient(rgba(9,10,31,.9),rgba(9,10,31,0));display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.arena .qbar b{font-size:24px}
+.arena .hud{margin-left:auto;display:flex;gap:12px;font-weight:700}
+.cry{position:absolute;width:min(23%,170px);min-height:70px;border:0;color:#fff;font-weight:700;font-size:16px;padding:12px 8px;clip-path:polygon(50% 0,100% 28%,100% 72%,50% 100%,0 72%,0 28%);
+ background:linear-gradient(160deg,#7fe7ff,#3a7bff 45%,#7a3cff);text-shadow:0 1px 2px rgba(0,0,0,.4);will-change:transform}
+.cry:nth-child(4n+1){background:linear-gradient(160deg,#ffd36b,#ff7a3d 50%,#d1348f)}
+.cry:nth-child(4n+2){background:linear-gradient(160deg,#8dffc8,#13b58a 50%,#0b6fa3)}
+.cry:nth-child(4n+3){background:linear-gradient(160deg,#ffb3e6,#d1348f 50%,#6a38e0)}
+.cry.bad{background:var(--bad)!important;animation:shake .35s}
+.cry.pop{transform:scale(1.4)!important;opacity:0;transition:all .3s}
+.arena .msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff;z-index:4;padding:20px}
+.arena .msg div{background:rgba(9,10,31,.75);padding:22px;border-radius:20px}
+.arena .flash{position:absolute;left:0;right:0;bottom:12px;text-align:center;color:#fff;font-weight:700;z-index:3}
+.arena .flash span{background:var(--bad);padding:6px 12px;border-radius:10px}
+
+/* results */
+.res{max-width:760px;margin:0 auto}
+.big{font-size:clamp(48px,10vw,80px);font-weight:800;line-height:1}
+.mlist{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+.mlist li{border-radius:12px;padding:10px 12px;background:var(--badbg);border-left:5px solid var(--bad)}
+.mlist li .w{color:var(--bad);font-weight:700;text-decoration:line-through}
+.mlist li .r{color:var(--good);font-weight:700}
+
+/* test */
+.tq{border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px;background:var(--card)}
+.tq.good{border-color:var(--good)}.tq.bad{border-color:var(--bad);background:var(--badbg)}
+.tq h4{margin:0 0 8px;font-size:18px}
+.tq .n{color:var(--mut);font-weight:600;margin-right:6px}
+.tq label.o{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;cursor:pointer;min-height:44px}
+.tq label.o input{width:20px;height:20px}
+.tq label.o.good{background:var(--goodbg);color:var(--good);font-weight:700}
+.tq label.o.bad{background:var(--bad);color:#fff;font-weight:700}
+.tq input[type=text]{font-size:18px;padding:10px 12px;border-radius:10px;border:2px solid var(--line);width:100%;background:var(--card)}
+.tq input[type=text].bad{border-color:var(--bad);color:var(--bad);background:var(--badbg)}
+.tq input[type=text].good{border-color:var(--good);color:var(--good)}
+.tq .corr{margin-top:6px;color:var(--good);font-weight:700}
+
+/* teacher */
+.ttabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.ttabs button{border:0;border-radius:999px;padding:10px 16px;background:var(--card);font-weight:600;min-height:44px}
+.ttabs button.on{background:var(--ink);color:var(--card)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.filters input,.filters select{font-size:16px;padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--card);min-height:44px}
+.scroll{overflow-x:auto}
+table.lt{width:100%;border-collapse:collapse;font-size:15px}
+.lt th{text-align:left;padding:8px;border-bottom:2px solid var(--line);font-size:13px;color:var(--mut);white-space:nowrap}
+.lt td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.lt tr.st{cursor:pointer}
+.lt tr.st:hover td{background:var(--soft)}
+.lt .det td{background:var(--soft)}
+.pct{display:inline-block;min-width:52px;text-align:center;border-radius:8px;padding:2px 6px;font-weight:700}
+.pct.hi{background:var(--goodbg);color:var(--good)}.pct.mid{background:var(--prt);color:var(--prt-i)}.pct.lo{background:var(--badbg);color:var(--bad)}
+.mist{color:var(--bad);font-size:13px;white-space:pre-line}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--card);border-radius:16px;padding:14px}
+.kpi b{display:block;font-size:30px;font-weight:800}
+.kpi span{color:var(--mut);font-size:14px}
+.note{font-size:14px;color:var(--mut)}
+.note b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--card);padding:12px 18px;border-radius:12px;z-index:100;font-weight:600;box-shadow:0 8px 30px rgba(0,0,0,.3);max-width:calc(100vw - 32px)}
+.status{font-size:13px;color:var(--mut);padding:18px 0;text-align:center}
+.setl{display:grid;gap:10px}
+.setl .it{background:var(--card);border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.setl .it b{margin-right:auto}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <div class="bar">
+   <div class="brand"><b>Deutsche Verben</b><span>Інтерактивна таблиця дієслів німецької мови</span></div>
+   <nav class="tabs" id="tabs"><a href="#table" data-v="table">Таблиця</a><a href="#train" data-v="train">Тренування</a><a href="#teacher" data-v="teacher" id="tabT" hidden>Вчитель</a></nav>
+   <button class="who" id="who" type="button">Увійти</button>
+  </div>
+  <div class="hero" id="hero">
+   <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Пошук: fahren, їхати, fuhr, gefahren…" autocomplete="off" aria-label="Пошук дієслова">
+   </div>
+   <div class="chips" id="gchips"></div>
+  </div>
+ </div>
+</header>
+
+<div class="selbar" id="selbar">
+ <div class="wrap">
+  <span>Вибрано для заучування: <span class="n" id="selN">0</span></span>
+  <button class="btn p sm" id="selTrain" type="button">Тренувати вибрані</button>
+  <button class="btn g sm" id="selClear" type="button">Очистити вибір</button>
+  <span class="legend">Натисніть на інфінітив — повне відмінювання і керування. Значок динаміка — озвучення.</span>
+ </div>
+</div>
+
+<main>
+ <div class="wrap">
+  <section id="v-table">
+   <div class="tablecard">
+    <table class="vt" id="tbl">
+     <thead><tr>
+      <th></th><th>Інфінітив</th><th>Переклад</th>
+      <th class="c-praes">Präsens<small>er/sie/es</small></th>
+      <th class="c-prt">Präteritum<small>er/sie/es</small></th>
+      <th class="c-perf">Perfekt<small>er/sie/es</small></th>
+      <th class="c-k1">Konjunktiv I<small>er/sie/es</small></th>
+      <th class="c-k2">Konjunktiv II<small>er/sie/es</small></th>
+      <th class="c-imp">Imperativ<small>du · ihr</small></th>
+     </tr></thead>
+    </table>
+    <div class="empty" id="empty" hidden>Нічого не знайдено. Спробуйте іншу форму або переклад.</div>
+   </div>
+  </section>
+
+  <section id="v-train" hidden>
+   <div id="trSetup">
+    <div class="panel"><h3>1. Які дієслова тренуємо</h3><div class="srcs" id="srcs"></div></div>
+    <div class="panel"><h3>2. Рівень і що саме вчимо</h3><div class="levels" id="lvls"></div><div class="chips" id="flds"></div></div>
+    <div class="panel"><h3>3. Оберіть режим</h3><div class="modes" id="modes"></div></div>
+   </div>
+   <div id="trRun" hidden>
+    <div class="runbar">
+     <button class="btn g sm" id="trBack" type="button">← До вибору режиму</button>
+     <b id="trTitle"></b>
+     <label class="sp"><input type="checkbox" id="autoSay" checked> автоозвучення</label>
+    </div>
+    <div id="stage"></div>
+   </div>
+  </section>
+
+  <section id="v-teacher" hidden>
+   <div class="ttabs" id="ttabs">
+    <button data-tt="log" class="on" type="button">Журнал учнів</button>
+    <button data-tt="verbs" type="button">Редагування дієслів</button>
+    <button data-tt="sets" type="button">Набори для учнів</button>
+    <button data-tt="conn" type="button">Підключення</button>
+   </div>
+   <div id="tt"></div>
+  </section>
+  <div class="status" id="status">Завантаження…</div>
+ </div>
+</main>
+
+<dialog id="dlg"></dialog>
+<dialog id="dlg2" class="sm"></dialog>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+/* ===================== ДАНІ ===================== */
+/* Формат рядка: інфінітив # переклад # Präsens (er) # Präteritum (er) # Partizip II # допоміжне (h=haben, s=sein, hs/sh — обидва, перше основне) # Konjunktiv II (er) # керування (варіанти через " | ", приклад після " — ")
+   Відокремлюваний префікс позначається рискою: an|fangen. Альтернативні форми — через "/". */
+const RAW={
+strong:`
+an|fangen#починати(ся)#fängt#fing#angefangen#h#finge#mit + Dat anfangen — Wir fangen mit der Arbeit an. | zu + Inf anfangen — Es fängt an zu regnen.
+an|kommen#прибувати#kommt#kam#angekommen#s#käme#in + Dat ankommen — Der Zug kommt in Berlin an. | auf + Akk ankommen — Es kommt auf dich an.
+an|rufen#телефонувати#ruft#rief#angerufen#h#riefe#jmdn. (Akk) anrufen — Ich rufe dich morgen an. | bei + Dat anrufen — Ruf bei der Firma an!
+auf|stehen#вставати#steht#stand#aufgestanden#s#stünde/stände#um + Uhrzeit aufstehen — Ich stehe um 7 Uhr auf.
+aus|sehen#виглядати#sieht#sah#ausgesehen#h#sähe#wie + Nom aussehen — Er sieht wie sein Vater aus. | + Adj aussehen — Du siehst müde aus.
+aus|steigen#виходити (з транспорту)#steigt#stieg#ausgestiegen#s#stiege#aus + Dat aussteigen — Wir steigen aus dem Zug aus.
+befehlen#наказувати#befiehlt#befahl#befohlen#h#beföhle/befähle#jmdm. (Dat) etw. (Akk) befehlen — Der Offizier befiehlt den Soldaten den Rückzug.
+beginnen#починати(ся)#beginnt#begann#begonnen#h#begänne/begönne#mit + Dat beginnen — Wir beginnen mit der Übung.
+beißen#кусати#beißt#biss#gebissen#h#bisse#jmdn. (Akk) / in + Akk beißen — Der Hund hat mich ins Bein gebissen.
+bekommen#отримувати#bekommt#bekam#bekommen#h#bekäme#etw. (Akk) von + Dat bekommen — Ich habe einen Brief von ihr bekommen.
+beschreiben#описувати#beschreibt#beschrieb#beschrieben#h#beschriebe#jmdm. (Dat) etw. (Akk) beschreiben — Beschreib mir bitte den Weg!
+betrügen#обманювати#betrügt#betrog#betrogen#h#betröge#jmdn. (Akk) um + Akk betrügen — Er hat sie um ihr Geld betrogen.
+biegen#гнути, повертати#biegt#bog#gebogen#hs#böge#etw. (Akk) biegen — Er biegt den Draht. | um + Akk biegen (sein) — Das Auto ist um die Ecke gebogen.
+bieten#пропонувати#bietet#bot#geboten#h#böte#jmdm. (Dat) etw. (Akk) bieten — Man bietet ihm eine gute Stelle.
+binden#зв'язувати#bindet#band#gebunden#h#bände#etw. (Akk) an + Akk binden — Er bindet das Boot an den Baum.
+bitten#просити#bittet#bat#gebeten#h#bäte#jmdn. (Akk) um + Akk bitten — Ich bitte dich um Hilfe.
+blasen#дути#bläst#blies#geblasen#h#bliese#in + Akk blasen — Er bläst in die Trompete.
+bleiben#залишатися#bleibt#blieb#geblieben#s#bliebe#bei + Dat bleiben — Bleib bei mir! | in + Dat bleiben — Ich bleibe heute zu Hause.
+braten#смажити#brät#briet#gebraten#h#briete#etw. (Akk) braten — Sie brät Fleisch in der Pfanne.
+brechen#ламати#bricht#brach#gebrochen#hs#bräche#sich (Dat) etw. (Akk) brechen — Er hat sich das Bein gebrochen. | mit + Dat brechen — Sie bricht mit der Tradition.
+ein|laden#запрошувати#lädt#lud#eingeladen#h#lüde#jmdn. (Akk) zu + Dat einladen — Ich lade dich zum Geburtstag ein.
+ein|steigen#сідати (в транспорт)#steigt#stieg#eingestiegen#s#stiege#in + Akk einsteigen — Wir steigen in den Bus ein.
+empfehlen#рекомендувати#empfiehlt#empfahl#empfohlen#h#empföhle/empfähle#jmdm. (Dat) etw. (Akk) empfehlen — Ich empfehle dir dieses Buch.
+entscheiden#вирішувати#entscheidet#entschied#entschieden#h#entschiede#über + Akk entscheiden — Der Direktor entscheidet über das Projekt. | sich für + Akk entscheiden — Ich entscheide mich für das rote Kleid.
+erfahren#дізнаватися#erfährt#erfuhr#erfahren#h#erführe#etw. (Akk) von + Dat erfahren — Ich habe es von meiner Freundin erfahren. | über + Akk erfahren — Wir erfahren viel über die Geschichte.
+erschrecken#лякатися#erschrickt#erschrak#erschrocken#s#erschräke#vor + Dat erschrecken — Das Kind erschrickt vor dem Hund. | über + Akk erschrecken — Ich erschrak über die Nachricht.
+essen#їсти#isst#aß#gegessen#h#äße#etw. (Akk) essen — Ich esse gern Äpfel. | zu Mittag / zu Abend essen — Wir essen um 13 Uhr zu Mittag.
+fahren#їхати#fährt#fuhr#gefahren#sh#führe#mit + Dat fahren — Ich fahre mit dem Bus. | nach + Dat / in + Akk fahren — Wir fahren nach Berlin. | etw. (Akk) fahren (haben) — Er hat das Auto selbst gefahren.
+fallen#падати#fällt#fiel#gefallen#s#fiele#auf + Akk fallen — Das Buch fällt auf den Boden. | jmdm. (Dat) schwerfallen — Deutsch fällt mir nicht schwer.
+fangen#ловити#fängt#fing#gefangen#h#finge#etw. (Akk) fangen — Die Katze fängt eine Maus.
+fern|sehen#дивитися телевізор#sieht#sah#ferngesehen#h#sähe#
+finden#знаходити, вважати#findet#fand#gefunden#h#fände#etw. (Akk) finden — Ich finde meinen Schlüssel nicht. | etw. (Akk) + Adj finden — Ich finde den Film spannend.
+fliegen#літати#fliegt#flog#geflogen#sh#flöge#nach + Dat fliegen — Wir fliegen nach Spanien. | mit + Dat fliegen — Er fliegt mit Lufthansa.
+fliehen#тікати#flieht#floh#geflohen#s#flöhe#vor + Dat fliehen — Sie flohen vor dem Krieg. | aus + Dat fliehen — Er floh aus dem Gefängnis.
+fließen#текти#fließt#floss#geflossen#s#flösse#in + Akk fließen — Der Rhein fließt in die Nordsee. | durch + Akk fließen — Die Donau fließt durch Wien.
+fressen#жерти (про тварин)#frisst#fraß#gefressen#h#fräße#etw. (Akk) fressen — Der Hund frisst Fleisch.
+frieren#мерзнути#friert#fror#gefroren#hs#fröre#an + Dat frieren — Ich friere an den Händen.
+geben#давати#gibt#gab#gegeben#h#gäbe#jmdm. (Dat) etw. (Akk) geben — Gib mir bitte das Buch! | es gibt + Akk — Es gibt hier einen schönen Park.
+gefallen#подобатися#gefällt#gefiel#gefallen#h#gefiele#jmdm. (Dat) gefallen — Die Stadt gefällt mir.
+gehen#іти#geht#ging#gegangen#s#ginge#zu + Dat gehen — Ich gehe zum Arzt. | in + Akk gehen — Wir gehen ins Kino. | es geht um + Akk — Es geht um deine Zukunft.
+gelingen#вдаватися#gelingt#gelang#gelungen#s#gelänge#jmdm. (Dat) gelingen — Der Kuchen ist mir gut gelungen.
+gelten#бути дійсним, вважатися#gilt#galt#gegolten#h#gälte/gölte#als + Nom gelten — Er gilt als guter Lehrer. | für + Akk gelten — Die Regel gilt für alle.
+genießen#насолоджуватися#genießt#genoss#genossen#h#genösse#etw. (Akk) genießen — Wir genießen die Sonne.
+geschehen#траплятися, ставатися#geschieht#geschah#geschehen#s#geschähe#jmdm. (Dat) geschehen — Was ist dir geschehen?
+gewinnen#вигравати#gewinnt#gewann#gewonnen#h#gewönne/gewänne#etw. (Akk) gewinnen — Sie gewinnt den ersten Preis. | gegen + Akk gewinnen — Wir gewinnen gegen Bayern.
+gießen#лити, поливати#gießt#goss#gegossen#h#gösse#etw. (Akk) gießen — Ich gieße die Blumen. | in + Akk gießen — Er gießt Wasser in das Glas.
+gleichen#бути схожим#gleicht#glich#geglichen#h#gliche#jmdm. (Dat) gleichen — Er gleicht seinem Bruder.
+graben#копати#gräbt#grub#gegraben#h#grübe#nach + Dat graben — Sie graben nach Gold.
+greifen#хапати, брати#greift#griff#gegriffen#h#griffe#nach + Dat greifen — Das Kind greift nach dem Ball. | zu + Dat greifen — Er greift zum Telefon.
+halten#тримати, зупинятися#hält#hielt#gehalten#h#hielte#jmdn./etw. für + Akk halten — Ich halte ihn für klug. | von + Dat halten — Was hältst du von der Idee? | an + Dat halten — Der Bus hält an der Ecke.
+hängen#висіти#hängt#hing#gehangen#h#hinge#an + Dat hängen — Das Bild hängt an der Wand.
+heben#піднімати#hebt#hob#gehoben#h#höbe#etw. (Akk) heben — Er hebt den schweren Koffer.
+heißen#називатися#heißt#hieß#geheißen#h#hieße#wie + Nom heißen — Wie heißt du? | es heißt — In dem Brief heißt es, dass er kommt.
+helfen#допомагати#hilft#half#geholfen#h#hülfe/hälfe#jmdm. (Dat) bei + Dat helfen — Ich helfe dir bei den Hausaufgaben.
+klingen#звучати#klingt#klang#geklungen#h#klänge#wie + Nom / nach + Dat klingen — Das klingt nach einem guten Plan.
+kommen#приходити#kommt#kam#gekommen#s#käme#aus + Dat kommen — Ich komme aus der Ukraine. | zu + Dat kommen — Komm morgen zu mir! | auf + Akk kommen — Wie kommst du auf diese Idee?
+kriechen#повзати#kriecht#kroch#gekrochen#s#kröche#unter + Akk kriechen — Die Katze kriecht unter das Bett.
+laden#вантажити, заряджати#lädt#lud#geladen#h#lüde#etw. (Akk) in / auf + Akk laden — Er lädt die Kisten auf den LKW.
+lassen#дозволяти, залишати#lässt#ließ#gelassen#h#ließe#jmdn. etw. tun lassen — Lass mich schlafen! | etw. (Akk) irgendwo lassen — Ich lasse das Auto zu Hause.
+laufen#бігати, ходити пішки#läuft#lief#gelaufen#s#liefe#zu + Dat / nach + Dat laufen — Er läuft schnell nach Hause.
+leiden#страждати, хворіти#leidet#litt#gelitten#h#litte#an + Dat leiden — Sie leidet an Grippe. | unter + Dat leiden — Er leidet unter Stress.
+leihen#позичати#leiht#lieh#geliehen#h#liehe#jmdm. (Dat) etw. (Akk) leihen — Kannst du mir dein Fahrrad leihen? | sich (Dat) etw. von + Dat leihen — Ich leihe mir ein Buch von Anna.
+lesen#читати#liest#las#gelesen#h#läse#etw. (Akk) lesen — Ich lese einen Roman. | über + Akk / von + Dat lesen — Wir lesen über die Geschichte Berlins.
+liegen#лежати#liegt#lag#gelegen#h#läge#auf / in / unter + Dat liegen — Das Buch liegt auf dem Tisch. | an + Dat liegen — Es liegt an dir.
+lügen#брехати#lügt#log#gelogen#h#löge#jmdn. (Akk) anlügen — Er hat mich angelogen.
+messen#міряти#misst#maß#gemessen#h#mäße#etw. (Akk) messen — Der Arzt misst das Fieber. | sich mit + Dat messen — Er misst sich mit dem Weltmeister.
+nehmen#брати#nimmt#nahm#genommen#h#nähme#etw. (Akk) nehmen — Ich nehme den Bus. | Rücksicht auf + Akk nehmen — Nimm Rücksicht auf die Kinder!
+pfeifen#свистіти#pfeift#pfiff#gepfiffen#h#pfiffe#auf + Akk pfeifen (розм.) — Ich pfeife auf seine Meinung.
+raten#радити, вгадувати#rät#riet#geraten#h#riete#jmdm. (Dat) zu + Dat raten — Der Arzt rät mir zu mehr Sport.
+reiben#терти#reibt#rieb#gerieben#h#riebe#sich (Dat) etw. (Akk) reiben — Er reibt sich die Augen.
+reißen#рвати#reißt#riss#gerissen#hs#risse#an + Dat reißen — Der Hund reißt an der Leine.
+reiten#їздити верхи#reitet#ritt#geritten#sh#ritte#auf + Dat reiten — Sie reitet auf einem Pferd.
+riechen#пахнути, нюхати#riecht#roch#gerochen#h#röche#nach + Dat riechen — Es riecht nach Kaffee. | an + Dat riechen — Er riecht an der Blume.
+rufen#кликати#ruft#rief#gerufen#h#riefe#jmdn. (Akk) rufen — Ruf den Arzt! | nach + Dat rufen — Das Kind ruft nach der Mutter. | um Hilfe rufen — Sie ruft um Hilfe.
+scheinen#світити, здаватися#scheint#schien#geschienen#h#schiene#jmdm. (Dat) + Adj scheinen — Die Aufgabe scheint mir schwer. | zu + Inf scheinen — Er scheint krank zu sein.
+schieben#сунути, штовхати#schiebt#schob#geschoben#h#schöbe#etw. (Akk) schieben — Sie schiebt den Kinderwagen. | auf + Akk schieben — Er schiebt die Schuld auf mich.
+schießen#стріляти#schießt#schoss#geschossen#hs#schösse#auf + Akk schießen — Er schießt auf das Tor.
+schlafen#спати#schläft#schlief#geschlafen#h#schliefe#bei + Dat schlafen — Ich schlafe heute bei meiner Oma.
+schlagen#бити#schlägt#schlug#geschlagen#h#schlüge#jmdn. (Akk) schlagen — Man darf niemanden schlagen. | gegen / an + Akk schlagen — Der Regen schlägt gegen das Fenster.
+schließen#зачиняти, укладати#schließt#schloss#geschlossen#h#schlösse#etw. (Akk) schließen — Schließ bitte die Tür! | aus + Dat schließen — Daraus schließe ich, dass er recht hat. | Freundschaft mit + Dat schließen — Er schließt Freundschaft mit Tom.
+schmelzen#танути#schmilzt#schmolz#geschmolzen#sh#schmölze#
+schneiden#різати#schneidet#schnitt#geschnitten#h#schnitte#etw. (Akk) schneiden — Sie schneidet das Brot. | sich (Akk) in + Akk schneiden — Ich habe mich in den Finger geschnitten.
+schreiben#писати#schreibt#schrieb#geschrieben#h#schriebe#jmdm. (Dat) / an + Akk schreiben — Ich schreibe meiner Mutter einen Brief. | über + Akk schreiben — Er schreibt über seine Reise.
+schreien#кричати#schreit#schrie#geschrien#h#schriee#nach + Dat schreien — Das Baby schreit nach der Mutter. | vor + Dat schreien — Er schreit vor Schmerz.
+schweigen#мовчати#schweigt#schwieg#geschwiegen#h#schwiege#über + Akk / zu + Dat schweigen — Er schweigt zu den Vorwürfen.
+schwimmen#плавати#schwimmt#schwamm#geschwommen#sh#schwömme/schwämme#in + Dat schwimmen — Wir schwimmen im See. | über + Akk schwimmen — Er schwimmt über den Fluss.
+schwören#присягати, клястися#schwört#schwor#geschworen#h#schwüre#jmdm. (Dat) etw. (Akk) schwören — Er schwört ihr Treue. | auf + Akk schwören — Sie schwört auf dieses Rezept.
+sehen#бачити#sieht#sah#gesehen#h#sähe#jmdn./etw. (Akk) sehen — Ich sehe dich. | nach + Dat sehen — Sieh bitte nach den Kindern!
+singen#співати#singt#sang#gesungen#h#sänge#etw. (Akk) singen — Wir singen ein Lied.
+sinken#опускатися, тонути#sinkt#sank#gesunken#s#sänke#auf + Akk sinken — Die Temperatur sinkt auf null Grad.
+sitzen#сидіти#sitzt#saß#gesessen#h#säße#auf / an / in + Dat sitzen — Er sitzt am Tisch.
+sprechen#говорити#spricht#sprach#gesprochen#h#spräche#mit + Dat über + Akk sprechen — Ich spreche mit dem Lehrer über die Prüfung. | von + Dat sprechen — Sie spricht von ihrem Urlaub.
+springen#стрибати#springt#sprang#gesprungen#s#spränge#über + Akk springen — Der Hund springt über den Zaun. | in + Akk springen — Er springt ins Wasser.
+stechen#колоти, жалити#sticht#stach#gestochen#h#stäche#jmdn. (Akk) stechen — Eine Biene hat mich gestochen.
+stehen#стояти, пасувати#steht#stand#gestanden#h#stünde/stände#jmdm. (Dat) stehen — Das Kleid steht dir gut. | auf / an / in + Dat stehen — Die Vase steht auf dem Tisch. | zu + Dat stehen — Ich stehe zu meinem Wort.
+stehlen#красти#stiehlt#stahl#gestohlen#h#stähle/stöhle#jmdm. (Dat) etw. (Akk) stehlen — Man hat mir das Handy gestohlen.
+steigen#підніматися, сходити#steigt#stieg#gestiegen#s#stiege#auf + Akk steigen — Wir steigen auf den Berg. | in + Akk steigen — Er steigt ins Auto.
+sterben#помирати#stirbt#starb#gestorben#s#stürbe#an + Dat sterben — Er starb an einem Herzinfarkt.
+stinken#смердіти#stinkt#stank#gestunken#h#stänke#nach + Dat stinken — Hier stinkt es nach Rauch.
+stoßen#штовхати, натрапляти#stößt#stieß#gestoßen#hs#stieße#auf + Akk stoßen (sein) — Wir sind auf ein Problem gestoßen. | gegen + Akk stoßen — Er stößt gegen den Tisch.
+streiten#сперечатися, сваритися#streitet#stritt#gestritten#h#stritte#sich mit + Dat über + Akk streiten — Ich streite mich mit meinem Bruder über das Spiel. | um + Akk streiten — Sie streiten um das Erbe.
+tragen#носити#trägt#trug#getragen#h#trüge#etw. (Akk) tragen — Sie trägt eine Brille.
+treffen#зустрічати, влучати#trifft#traf#getroffen#h#träfe#jmdn. (Akk) treffen — Ich treffe meine Freunde. | sich mit + Dat treffen — Ich treffe mich mit Anna im Café.
+treiben#гнати, займатися#treibt#trieb#getrieben#hs#triebe#Sport treiben — Er treibt jeden Tag Sport.
+treten#ступати, входити#tritt#trat#getreten#sh#träte#in + Akk treten — Sie tritt ins Zimmer. | auf + Akk treten — Er ist mir auf den Fuß getreten.
+trinken#пити#trinkt#trank#getrunken#h#tränke#etw. (Akk) trinken — Ich trinke Tee. | auf + Akk trinken — Wir trinken auf deine Gesundheit!
+tun#робити#tut#tat#getan#h#täte#etw. (Akk) tun — Was tust du da? | jmdm. (Dat) leidtun — Es tut mir leid.
+um|steigen#пересідати#steigt#stieg#umgestiegen#s#stiege#in + Akk umsteigen — In Köln steigen wir in den ICE um.
+unterhalten#розважати; (sich) розмовляти#unterhält#unterhielt#unterhalten#h#unterhielte#sich mit + Dat über + Akk unterhalten — Ich unterhalte mich mit ihm über Musik.
+verbieten#забороняти#verbietet#verbot#verboten#h#verböte#jmdm. (Dat) etw. (Akk) verbieten — Die Mutter verbietet ihm das Handy.
+vergessen#забувати#vergisst#vergaß#vergessen#h#vergäße#etw./jmdn. (Akk) vergessen — Vergiss deine Tasche nicht!
+vergleichen#порівнювати#vergleicht#verglich#verglichen#h#vergliche#jmdn./etw. (Akk) mit + Dat vergleichen — Vergleiche die Preise miteinander!
+verlassen#залишати, покидати#verlässt#verließ#verlassen#h#verließe#jmdn./etw. (Akk) verlassen — Er verlässt das Haus um 8 Uhr. | sich auf + Akk verlassen — Du kannst dich auf mich verlassen.
+verlieren#втрачати, програвати#verliert#verlor#verloren#h#verlöre#etw. (Akk) verlieren — Ich habe meinen Schlüssel verloren. | gegen + Akk verlieren — Wir haben gegen Dortmund verloren.
+verschwinden#зникати#verschwindet#verschwand#verschwunden#s#verschwände#aus + Dat verschwinden — Das Geld ist aus der Kasse verschwunden.
+verstehen#розуміти#versteht#verstand#verstanden#h#verstünde/verstände#etw. (Akk) verstehen — Ich verstehe die Frage nicht. | sich mit + Dat verstehen — Ich verstehe mich gut mit ihr. | etw. von + Dat verstehen — Er versteht viel von Autos.
+verzeihen#прощати#verzeiht#verzieh#verziehen#h#verziehe#jmdm. (Dat) etw. (Akk) verzeihen — Verzeih mir meinen Fehler!
+vor|schlagen#пропонувати#schlägt#schlug#vorgeschlagen#h#schlüge#jmdm. (Dat) etw. (Akk) vorschlagen — Ich schlage dir einen Ausflug vor.
+wachsen#рости#wächst#wuchs#gewachsen#s#wüchse#
+waschen#мити, прати#wäscht#wusch#gewaschen#h#wüsche#sich (Dat) etw. (Akk) waschen — Ich wasche mir die Hände.
+weisen#вказувати#weist#wies#gewiesen#h#wiese#auf + Akk weisen — Er weist auf das Schild.
+werben#рекламувати, вербувати#wirbt#warb#geworben#h#würbe#für + Akk werben — Die Firma wirbt für ein neues Produkt. | um + Akk werben — Er wirbt um ihre Liebe.
+werfen#кидати#wirft#warf#geworfen#h#würfe#etw. (Akk) in / auf + Akk werfen — Er wirft den Ball auf das Dach.
+wiegen#важити#wiegt#wog#gewogen#h#wöge#etw. (Akk) wiegen — Der Verkäufer wiegt das Obst.
+ziehen#тягнути, переїжджати#zieht#zog#gezogen#hs#zöge#an + Dat ziehen — Er zieht an dem Seil. | nach + Dat / in + Akk ziehen (sein) — Wir sind nach München gezogen.
+zwingen#змушувати#zwingt#zwang#gezwungen#h#zwänge#jmdn. (Akk) zu + Dat zwingen — Niemand zwingt dich zu dieser Arbeit.
+`,
+aux:`
+haben#мати#hat#hatte#gehabt#h#hätte#etw. (Akk) haben — Ich habe einen Bruder. | Angst vor + Dat haben — Sie hat Angst vor Hunden. | Lust auf + Akk haben — Ich habe Lust auf Pizza.
+sein#бути#ist#war#gewesen#s#wäre#+ Nom sein — Er ist Lehrer. | aus + Dat sein — Ich bin aus Kyjiw. | für / gegen + Akk sein — Ich bin für diesen Vorschlag.
+werden#ставати#wird#wurde#geworden#s#würde#+ Nom / Adj werden — Er wird Arzt. Es wird kalt. | zu + Dat werden — Das Wasser wird zu Eis.
+`,
+modal:`
+dürfen#могти (мати дозвіл)#darf#durfte#gedurft#h#dürfte#+ Infinitiv без zu — Darf ich hier sitzen?
+können#могти, уміти#kann#konnte#gekonnt#h#könnte#+ Infinitiv без zu — Ich kann schwimmen. | etw. (Akk) können — Sie kann gut Deutsch.
+mögen#любити, подобатися#mag#mochte#gemocht#h#möchte#jmdn./etw. (Akk) mögen — Ich mag Schokolade. | möchte + Infinitiv — Ich möchte nach Hause gehen.
+müssen#мусити#muss#musste#gemusst#h#müsste#+ Infinitiv без zu — Ich muss heute arbeiten.
+sollen#бути повинним#soll#sollte#gesollt#h#sollte#+ Infinitiv без zu — Du sollst deine Hausaufgaben machen.
+wollen#хотіти#will#wollte#gewollt#h#wollte#+ Infinitiv без zu — Ich will Arzt werden. | etw. (Akk) wollen — Er will ein neues Auto.
+`,
+mixed:`
+brennen#горіти#brennt#brannte#gebrannt#h#brennte#auf + Akk brennen — Ich brenne auf die Antwort. | vor + Dat brennen — Er brennt vor Neugier.
+bringen#приносити#bringt#brachte#gebracht#h#brächte#jmdm. (Dat) etw. (Akk) bringen — Bring mir bitte ein Glas Wasser! | jmdn. zu + Dat bringen — Er bringt mich zum Lachen.
+denken#думати#denkt#dachte#gedacht#h#dächte#an + Akk denken — Ich denke oft an dich. | über + Akk denken — Was denkst du über das Buch? | von + Dat denken — Was denkt er von mir?
+kennen#знати (бути знайомим)#kennt#kannte#gekannt#h#kennte#jmdn./etw. (Akk) kennen — Kennst du diesen Mann?
+nennen#називати#nennt#nannte#genannt#h#nennte#jmdn. (Akk) + Akk nennen — Wir nennen ihn Max. | nach + Dat nennen — Sie nennen das Kind nach dem Opa.
+rennen#бігти, мчати#rennt#rannte#gerannt#s#rennte#zu + Dat / nach + Dat rennen — Er rennt zum Bus.
+senden#посилати#sendet#sandte/sendete#gesandt/gesendet#h#sendete#jmdm. (Dat) etw. (Akk) senden — Ich sende dir ein Foto. | an + Akk senden — Sende die Mail an den Chef!
+wenden#повертати; (sich) звертатися#wendet#wandte/wendete#gewandt/gewendet#h#wendete#sich an + Akk wenden — Wenden Sie sich an den Lehrer!
+wissen#знати#weiß#wusste#gewusst#h#wüsste#von + Dat / über + Akk wissen — Ich weiß nichts von diesem Plan. | etw. (Akk) wissen — Weißt du die Antwort?
+`};
+
+const GROUPS=[
+ {k:'strong',n:'Сильні дієслова',c:'var(--strong)'},
+ {k:'aux',n:'Допоміжні дієслова',c:'var(--aux)'},
+ {k:'modal',n:'Модальні дієслова',c:'var(--modal)'},
+ {k:'mixed',n:'Дієслова мішаної відміни',c:'var(--mixed)'}];
+const PERS=['ich','du','er/sie/es','wir','ihr','sie/Sie'];
+const TENSES=[
+ ['praes','Präsens','теперішній час'],['prt','Präteritum','минулий (розповідний) час'],['perf','Perfekt','минулий (розмовний) час'],
+ ['plusq','Plusquamperfekt','давноминулий час'],['fut1','Futur I','майбутній час'],['fut2','Futur II','майбутній доконаний час'],
+ ['k1','Konjunktiv I','непряма мова'],['k2','Konjunktiv II','умовний спосіб (теперішній)'],['wue','würde + Infinitiv','умовний спосіб, описова форма'],
+ ['k2v','Konjunktiv II Vergangenheit','умовний спосіб (минулий)']];
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+
+{
+/* ===================== ДОПОМІЖНІ ===================== */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.random()*a.length|0];
+const first=s=>String(s??'').split('/')[0].trim();
+const LS={get(k,d){try{const v=localStorage.getItem('dv_'+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('dv_'+k,JSON.stringify(v))}catch{}}};
+const vid=s=>String(s).replace('|','').toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[^a-z0-9]/g,'');
+const N=s=>String(s??'').toLowerCase().replace(/[’ʼ`]/g,"'").replace(/[!?.,;:]/g,' ').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/\s+/g,' ').trim();
+const sayBtn=(t,cls='')=>`<button class="say ${cls}" type="button" data-say="${esc(t)}" aria-label="Озвучити: ${esc(t)}">${SPK}</button>`;
+const fmtDT=t=>{const d=new Date(t);return d.toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'})+' '+d.toLocaleTimeString('uk-UA',{hour:'2-digit',minute:'2-digit'})};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,2600)};
+const showD=d=>{if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','')};
+const closeD=d=>{if(d.close)d.close();else d.removeAttribute('open')};
+
+/* ===================== ДІЄСЛОВА ===================== */
+let BASE=[];
+for(const g in RAW)for(const line of RAW[g].trim().split('\n')){
+ const f=line.split('#').map(s=>s.trim());if(f.length<7)continue;
+ BASE.push({id:vid(f[0]),g,inf:f[0],uk:f[1],p3:f[2],pt:f[3],p2:f[4],aux:f[5],k2:f[6],rek:f[7]||'',imp:''});
+}
+const BASEMAP=Object.fromEntries(BASE.map(v=>[v.id,v]));
+let OVER={}, SETS=[], VERBS=[], VMAP={};
+function rebuild(){
+ const m={};for(const v of BASE)m[v.id]={...v};
+ for(const id in OVER){const o=OVER[id];if(o.deleted){delete m[id];continue}m[id]={...(m[id]||{}),...o,id,_ed:true}}
+ VERBS=Object.values(m).filter(v=>v.inf&&GROUPS.some(g=>g.k===v.g));
+ VERBS.sort((a,b)=>dispInf(a).localeCompare(dispInf(b),'de'));
+ VMAP=Object.fromEntries(VERBS.map(v=>[v.id,v]));
+}
+const parts=v=>{const i=v.inf.indexOf('|');return i<0?{pre:'',base:v.inf}:{pre:v.inf.slice(0,i),base:v.inf.slice(i+1)}};
+const dispInf=v=>v.inf.replace('|','');
+const stemOf=b=>b.endsWith('en')?b.slice(0,-2):b.endsWith('n')?b.slice(0,-1):b;
+const td=s=>/[td]$/.test(s), sib=s=>/(s|ß|z|x)$/.test(s);
+const PP=new Set(['duerfen','koennen','moegen','muessen','sollen','wollen','wissen']);
+const AUXP={h:['habe','hast','hat','haben','habt','haben'],s:['bin','bist','ist','sind','seid','sind']};
+const AUXT={h:['hatte','hattest','hatte','hatten','hattet','hatten'],s:['war','warst','war','waren','wart','waren']};
+const AUXK={h:['hätte','hättest','hätte','hätten','hättet','hätten'],s:['wäre','wärest','wäre','wären','wäret','wären']};
+const WERD=['werde','wirst','wird','werden','werdet','werden'], WUE=['würde','würdest','würde','würden','würdet','würden'];
+
+function conj(v){
+ const {pre,base}=parts(v), full=pre+base, st=stemOf(base), p3=first(v.p3), pt=first(v.pt), p2=first(v.p2), k2=first(v.k2);
+ const sx=a=>pre?a.map(x=>x+' '+pre):a, id=vid(full), a=(v.aux||'h')[0]==='s'?'s':'h';
+ let pres;
+ if(id==='sein')pres=['bin','bist','ist','sind','seid','sind'];
+ else if(id==='werden')pres=['werde','wirst','wird','werden','werdet','werden'];
+ else if(PP.has(id))pres=[p3,p3+(sib(p3)?'t':'st'),p3,base,st+'t',base];
+ else{
+  const reg=st+(td(st)?'et':'t');let du;
+  if(p3===reg)du=st+(td(st)?'est':sib(st)?'t':'st');
+  else if(/dt$/.test(p3))du=p3.slice(0,-1)+'st';
+  else if(td(st))du=p3+'st';
+  else{const b=p3.slice(0,-1);du=b+(sib(b)?'t':'st')}
+  pres=[st+'e',du,p3,base,st+(td(st)?'et':'t'),base];
+ }
+ const prt=pt.endsWith('e')?[pt,pt+'st',pt,pt+'n',pt+'t',pt+'n']:[pt,pt+((td(pt)||sib(pt))?'est':'st'),pt,pt+'en',pt+(td(pt)?'et':'t'),pt+'en'];
+ const k1=id==='sein'?['sei','seist','sei','seien','seiet','seien']:[st+'e',st+'est',st+'e',st+'en',st+'et',st+'en'];
+ const kk=k2.endsWith('e')?[k2,k2+'st',k2,k2+'n',k2+'t',k2+'n']:[k2,k2+'est',k2,k2+'en',k2+'et',k2+'en'];
+ const ai=a==='h'?'haben':'sein';
+ let imp=null;
+ if(v.g!=='modal'){
+  let du,ihr=pres[4],wir=base+' wir',Sie=base+' Sie';
+  if(v.imp)du=v.imp;
+  else if(id==='sein'){du='sei';ihr='seid';wir='seien wir';Sie='seien Sie'}
+  else if(id==='haben')du='hab(e)';
+  else if(id==='werden')du='werde';
+  else if(id==='wissen')du='wisse';
+  else{const reg=st+(td(st)?'et':'t');
+   if(p3!==reg&&!/[äöü]/.test(p3)&&!/[äöü]/.test(st))du=td(st)?p3:p3.slice(0,-1);
+   else du=td(st)?st+'e':st;}
+  const P=x=>pre?x+' '+pre:x;
+  imp={du:P(du),ihr:P(ihr),wir:P(wir),Sie:P(Sie)};
+ }
+ return {pres:sx(pres),prt:sx(prt),praes:sx(pres),
+  perf:AUXP[a].map(x=>x+' '+p2),plusq:AUXT[a].map(x=>x+' '+p2),
+  fut1:WERD.map(x=>x+' '+full),fut2:WERD.map(x=>x+' '+p2+' '+ai),
+  k1:sx(k1),k2:sx(kk),wue:WUE.map(x=>x+' '+full),k2v:AUXK[a].map(x=>x+' '+p2),imp,a,both:(v.aux||'').length>1,alt:(v.aux||'')[1]};
+}
+const C=v=>v._c||(v._c=conj(v));
+const altForms=(s,pre)=>String(s).split('/').map(x=>x.trim()+(pre?' '+pre:'')).join(' / ');
+const perfStr=v=>{const c=C(v);return c.perf[2]+(c.both?' / '+(c.alt==='s'?'ist':'hat')+' '+first(v.p2):'')};
+
+/* ===================== СТАН ===================== */
+let SEL=new Set(LS.get('sel',[]));
+let ME=LS.get('me',null);
+let GF=new Set(GROUPS.map(g=>g.k));
+let TEACH=false, VIEW='table';
+const saveSel=()=>{LS.set('sel',[...SEL]);$('#selN').textContent=SEL.size;$('#selTrain').disabled=!SEL.size;};
+
+/* ===================== ОЗВУЧЕННЯ ===================== */
+let TTS=null;
+const deVoice=()=>{try{const vs=speechSynthesis.getVoices().filter(v=>/^de([-_]|$)/i.test(v.lang));return vs.find(v=>/de[-_]DE/i.test(v.lang)&&/google|natural|online/i.test(v.name))||vs.find(v=>/de[-_]DE/i.test(v.lang))||vs[0]||null}catch{return null}};
+try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch{}
+function say(text){
+ text=String(text).replace(/er\/sie\/es/g,'er').replace(/sie\/Sie/g,'sie').replace(/[()]/g,'').replace(/\s*\/\s*/g,', ');
+ const v=deVoice();
+ if(window.speechSynthesis&&(v||!TTS)){
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='de-DE';if(v)u.voice=v;u.rate=.88;speechSynthesis.speak(u);return}catch{}
+ }
+ if(TTS)TTS.speak(text,{language:'de'}).catch(()=>{});
+ else toast('Озвучення недоступне в цьому браузері');
+}
+
+/* ===================== СХОВИЩЕ (журнал, правки вчителя) ===================== */
+const BACKEND_URL=window.VERBEN_BACKEND||''; // для окремого сайту: URL веб-застосунку Google Apps Script задається у config.js
+const B={mode:'local',db:null,user:null,uid:null,pin:sessionStorage.getItem('dv_pin')||'',
+ ready:null,
+ async init(){
+  const wait=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
+  if(!window.claude?.use&&!BACKEND_URL&&!window.google?.script?.run)await new Promise(r=>setTimeout(r,800));
+  if(window.claude?.use){
+   const [db,user,tts]=await Promise.all([wait(claude.use('db'),20000),wait(claude.use('user'),20000),wait(claude.use('tts'),20000)].map(p=>p.catch(()=>null)));
+   TTS=tts;
+   if(db){this.mode='claude';this.db=db;this.user=user;
+    try{this.uid=await user?.id()}catch{}
+    try{TEACH=!!(await user?.canEdit())||!!(await user?.isOwner())}catch{}
+   }
+  }else if(window.google?.script?.run||BACKEND_URL){this.mode='script';if(this.pin)TEACH=await this.checkPin(this.pin)}
+  else{this.mode='local';if(sessionStorage.getItem('dv_tl'))TEACH=true}
+  if(!this.uid){this.uid=LS.get('uid',null);if(!this.uid){this.uid='u'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);LS.set('uid',this.uid)}}
+ },
+ async loadShared(){
+  try{
+   if(this.mode==='claude'){
+    const [vs,ss]=await Promise.all([this.db.collection('verbs').get(),this.db.collection('sets').get()]);
+    OVER={};for(const d of vs.docs){const x=d.data();if(x&&x.id)OVER[x.id]=x}
+    SETS=ss.docs.map(d=>d.data()).filter(x=>x&&x.id);
+   }else if(this.mode==='script'){
+    const r=await this.S('data');
+    OVER={};for(const x of r.verbs||[])OVER[x.id]=x;SETS=r.sets||[];
+    LS.set('over_cache',OVER);LS.set('sets_cache',SETS);
+   }else{OVER=LS.get('over',{});SETS=LS.get('sets',[])}
+  }catch(e){console.warn(e);OVER=LS.get('over_cache',OVER);SETS=LS.get('sets_cache',SETS);this.offline=true}
+  SETS.sort((a,b)=>(b.t||0)-(a.t||0));
+ },
+ /* Google Apps Script: усередині веб-застосунку — google.script.run, інакше — POST на BACKEND_URL */
+ async S(action,data={}){
+  const body={...data,pin:data.pin??this.pin};
+  let r;
+  if(window.google?.script?.run)r=await new Promise((res,rej)=>google.script.run.withSuccessHandler(res).withFailureHandler(rej).api(action,body));
+  else r=await (await fetch(BACKEND_URL,{method:'POST',body:JSON.stringify({action,...body})})).json();
+  if(r&&r.error)throw new Error(r.error==='pin'?'неправильний PIN':r.error);
+  return r||{};
+ },
+ async post(body){const {action,...rest}=body;return this.S(action,rest)},
+ async checkPin(pin){try{return !!(await this.S('check',{pin})).ok}catch{return false}},
+ async saveVerb(o){
+  if(this.mode==='claude')await this.db.doc('verbs/'+o.id).set(o);
+  else if(this.mode==='script'){const r=await this.post({action:'saveVerb',item:o});if(r.error)throw r.error}
+  else{OVER[o.id]=o;LS.set('over',OVER)}
+  OVER[o.id]=o;
+ },
+ async resetVerb(id){
+  if(this.mode==='claude')await this.db.doc('verbs/'+id).delete();
+  else if(this.mode==='script'){const r=await this.post({action:'delVerb',id});if(r.error)throw r.error}
+  delete OVER[id];if(this.mode==='local')LS.set('over',OVER);
+ },
+ async saveSet(s){
+  if(this.mode==='claude')await this.db.doc('sets/'+s.id).set(s);
+  else if(this.mode==='script'){const r=await this.post({action:'saveSet',item:s});if(r.error)throw r.error}
+  SETS=[s,...SETS.filter(x=>x.id!==s.id)];if(this.mode==='local')LS.set('sets',SETS);
+ },
+ async delSet(id){
+  if(this.mode==='claude')await this.db.doc('sets/'+id).delete();
+  else if(this.mode==='script'){const r=await this.post({action:'delSet',id});if(r.error)throw r.error}
+  SETS=SETS.filter(x=>x.id!==id);if(this.mode==='local')LS.set('sets',SETS);
+ },
+ q:Promise.resolve(),
+ log(ev){
+  if(!ME||ME.teacher)return;
+  ev={t:Date.now(),...ev};
+  this.q=this.q.then(()=>this._log(ev)).catch(e=>console.warn('log',e));
+ },
+ async _log(ev){
+  await this.ready;
+  const eid=ev.t.toString(36)+Math.random().toString(36).slice(2,6);
+  if(this.mode==='claude'){
+   if(!this.uid)return;
+   const ref=this.db.doc('logs/'+this.uid);let p={};
+   try{const s=await ref.get();if(s.exists)p={...s.data()}}catch{}
+   p={...p,uid:this.uid,name:ME.name,cls:ME.cls,first:p.first||ev.t,last:ev.t,opens:(p.opens||0)+(ev.type==='open'?1:0),trains:(p.trains||0)+(ev.type==='train'?1:0)};
+   await ref.set(p);
+   await this.db.doc('logs/'+this.uid+'/events/'+eid).set(ev);
+  }else if(this.mode==='script'){
+   const rec={uid:this.uid,name:ME.name,cls:ME.cls,ev};
+   try{await this.S('log',rec)}catch(e){const P=LS.get('pending',[]);P.push(rec);LS.set('pending',P.slice(-500))}
+  }else{
+   const L=LS.get('logs',[]);L.push({...ev,uid:this.uid,name:ME.name,cls:ME.cls});LS.set('logs',L.slice(-3000));
+  }
+ },
+ /* записи, зроблені без інтернету, відправляються, щойно зв'язок з'явиться */
+ async flush(){
+  if(this.mode!=='script'||this.flushing)return;const P=LS.get('pending',[]);if(!P.length)return;
+  this.flushing=true;const left=[];
+  for(const rec of P){try{await this.S('log',rec)}catch{left.push(rec)}}
+  LS.set('pending',left);this.flushing=false;
+ },
+ async teacherLogs(){
+  if(this.mode==='claude'){
+   const ps=(await this.db.collection('logs').get()).docs.map(d=>({...d.data(),uid:d.data().uid||d.id}));
+   await Promise.all(ps.map(async p=>{try{p.events=(await this.db.collection('logs/'+p.uid+'/events').get()).docs.map(d=>d.data())}catch{p.events=[]}}));
+   return ps;
+  }
+  let rows;
+  if(this.mode==='script'){const r=await this.S('logs');rows=r.rows||[]}
+  else rows=LS.get('logs',[]);
+  const m={};
+  for(const r of rows){const p=m[r.uid]||(m[r.uid]={uid:r.uid,events:[]});p.events.push(r);if(!p.last||r.t>=p.last){p.last=r.t;p.name=r.name;p.cls=r.cls}}
+  return Object.values(m);
+ }
+};
+
+/* ===================== ТАБЛИЦЯ ===================== */
+function renderChips(){
+ $('#gchips').innerHTML=GROUPS.map(g=>`<button type="button" class="chip ${GF.has(g.k)?'on':''}" data-g="${g.k}"><i style="background:${g.c}"></i>${g.n}<small>${VERBS.filter(v=>v.g===g.k).length}</small></button>`).join('');
+}
+function cell(cls,l,txt,spk,small=''){return `<td class="${cls}" data-l="${l}"><span class="f">${esc(txt)}${small?`<small>${esc(small)}</small>`:''}</span>${spk?sayBtn(spk):''}</td>`}
+function rowHTML(v){
+ const c=C(v), I=dispInf(v), {pre}=parts(v);
+ const imp=c.imp?cell('c-imp','Imperativ',c.imp.du+'!',`${c.imp.du}! ${c.imp.ihr}! ${c.imp.Sie}!`,c.imp.ihr+'! · '+c.imp.Sie+'!'):`<td class="c-imp" data-l="Imperativ"><span class="f">—<small>немає</small></span></td>`;
+ return `<tr class="r" data-id="${v.id}">
+<td class="ck"><input type="checkbox" data-sel="${v.id}" ${SEL.has(v.id)?'checked':''} aria-label="Вибрати ${esc(I)}"></td>
+<td class="inf" data-l="Інфінітив"><button type="button" class="infb" data-open="${v.id}">${esc(I)}</button>${sayBtn(I)}${TEACH?`<button type="button" class="edb" data-edit="${v.id}" aria-label="Редагувати ${esc(I)}">✎</button>`:''}${v._ed&&TEACH?'<span class="tag">змінено</span>':''}</td>
+<td class="uk" data-l="Переклад">${esc(v.uk)}</td>
+${cell('c-praes','Präsens · er',c.pres[2],'er '+c.pres[2])}
+${cell('c-prt','Präteritum · er',altForms(v.pt,pre),'er '+c.prt[2])}
+${cell('c-perf','Perfekt · er',c.perf[2],'er '+c.perf[2],c.both?'також '+(c.alt==='s'?'ist':'hat')+' '+first(v.p2):'')}
+${cell('c-k1','Konjunktiv I · er',c.k1[2],'er '+c.k1[2])}
+${cell('c-k2','Konjunktiv II · er',altForms(v.k2,pre),'er '+c.k2[2],'або: würde '+I)}
+${imp}</tr>`;
+}
+function renderTable(){
+ const q=N($('#q').value);
+ const tbl=$('#tbl');$$('#tbl tbody').forEach(t=>t.remove());
+ let total=0;
+ for(const g of GROUPS){
+  if(!GF.has(g.k))continue;
+  const list=VERBS.filter(v=>v.g===g.k&&(!q||match(v,q)));
+  if(!list.length)continue;total+=list.length;
+  const tb=document.createElement('tbody');tb.className='g-'+g.k;
+  tb.innerHTML=`<tr class="gh"><td colspan="9">${g.n}<small>${list.length}</small><button type="button" data-selgroup="${g.k}">${list.every(v=>SEL.has(v.id))?'зняти вибір':'вибрати всі'}</button></td></tr>`+list.map(rowHTML).join('');
+  tbl.appendChild(tb);
+ }
+ $('#empty').hidden=!!total;
+}
+function match(v,q){
+ const c=C(v);
+ const hay=N([dispInf(v),v.uk,v.pt,v.p2,v.p3,v.k2,c.pres.join(' '),c.prt.join(' ')].join(' | '));
+ return hay.includes(q);
+}
+
+/* ===================== КАРТКА ДІЄСЛОВА ===================== */
+function rekHTML(v){
+ const items=String(v.rek||'').split('|').map(s=>s.trim()).filter(Boolean);
+ if(!items.length)return `<div class="rek"><h3>Керування</h3><span class="note">Особливого керування немає (або не вказано).</span></div>`;
+ return `<div class="rek"><h3>Керування (Rektion)</h3><ul>${items.map(s=>{const [p,ex]=s.split(' — ');return `<li><b>${esc(p)}</b>${ex?`<span>${esc(ex)}</span> ${sayBtn(ex)}`:''}</li>`}).join('')}</ul></div>`;
+}
+function openVerb(id){
+ const v=VMAP[id];if(!v)return;const c=C(v),I=dispInf(v),{pre}=parts(v);
+ const g=GROUPS.find(x=>x.k===v.g);
+ const kf=(cls,l,t)=>`<span class="kf" style="background:var(--${cls});color:var(--${cls}-i)"><span><small>${l}</small>${esc(t)}</span>${sayBtn(t)}</span>`;
+ const tcard=([k,n,d])=>{const f=c[k];return `<div class="tc ${k}"><h4>${n}${sayBtn(f.map((x,i)=>PERS[i]+' '+x).join(', '))}</h4><div class="d">${d}</div><table>${f.map((x,i)=>`<tr><td class="p">${PERS[i]}</td><td class="v">${esc(x)}</td><td>${sayBtn(PERS[i]+' '+x)}</td></tr>`).join('')}</table></div>`};
+ const impC=c.imp?`<div class="tc imp"><h4>Imperativ${sayBtn(`${c.imp.du}! ${c.imp.ihr}! ${c.imp.Sie}!`)}</h4><div class="d">наказовий спосіб</div><table>${[['du',c.imp.du],['ihr',c.imp.ihr],['wir',c.imp.wir],['Sie',c.imp.Sie]].map(([p,x])=>`<tr><td class="p">${p}</td><td class="v">${esc(x)}!</td><td>${sayBtn(x+'!')}</td></tr>`).join('')}</table></div>`:`<div class="tc imp"><h4>Imperativ</h4><div class="d">Модальні дієслова не мають наказового способу.</div></div>`;
+ const d=$('#dlg');
+ d.innerHTML=`<div class="dh g-${v.g}"><div><div style="opacity:.85;font-size:14px;font-weight:600">${g.n}</div><h2>${esc(I)} ${sayBtn(I,'big')}</h2><div class="uk">${esc(v.uk)}</div></div><button class="x" type="button" data-close aria-label="Закрити">×</button></div>
+<div class="db">
+ ${rekHTML(v)}
+ <div class="keyforms">
+  ${kf('praes','Präsens','er '+c.pres[2])}${kf('prt','Präteritum','er '+altForms(v.pt,pre))}${kf('perf','Perfekt','er '+perfStr(v))}
+  ${kf('k1','Konjunktiv I','er '+c.k1[2])}${kf('k2','Konjunktiv II','er '+altForms(v.k2,pre))}${c.imp?kf('imp','Imperativ',c.imp.du+'!'):''}
+ </div>
+ ${c.both?`<p class="note">Perfekt утворюється з <b>${c.a==='s'?'sein':'haben'}</b>, а в деяких значеннях — з <b>${c.alt==='s'?'sein':'haben'}</b> (див. керування).</p>`:''}
+ ${v.g==='modal'?`<p class="note">З інфінітивом іншого дієслова Perfekt має форму «hat … ${esc(dispInf(v))}» (Ich habe kommen <b>${esc(dispInf(v))}</b>).</p>`:''}
+ <div class="tgrid">${TENSES.map(tcard).join('')}${impC}</div>
+ <div class="dfoot">
+  <button type="button" class="btn ${SEL.has(v.id)?'g':'p'}" data-togsel="${v.id}">${SEL.has(v.id)?'Прибрати з вибраних':'Додати до вибраних для заучування'}</button>
+  ${TEACH?`<button type="button" class="btn g" data-edit="${v.id}">✎ Редагувати</button>`:''}
+ </div>
+</div>`;
+ showD(d);d.scrollTop=0;
+}
+
+/* ===================== РЕДАГУВАННЯ (вчитель) ===================== */
+function editVerb(id){
+ const v=id?VMAP[id]:{id:'',g:'strong',inf:'',uk:'',p3:'',pt:'',p2:'',aux:'h',k2:'',rek:'',imp:''};
+ const d=$('#dlg');
+ d.innerHTML=`<form class="form" id="ef">
+ <div style="display:flex;align-items:center;gap:10px"><h2>${id?'Редагування: '+esc(dispInf(v)):'Нове дієслово'}</h2><button class="btn g sm" type="button" data-close style="margin-left:auto">Закрити</button></div>
+ <div class="row2">
+  <label>Група<select id="e_g">${GROUPS.map(g=>`<option value="${g.k}" ${v.g===g.k?'selected':''}>${g.n}</option>`).join('')}</select></label>
+  <label>Інфінітив<input id="e_inf" required value="${esc(v.inf)}"><span class="hint">Відокремлюваний префікс — через риску: an|fangen</span></label>
+  <label>Переклад українською<input id="e_uk" required value="${esc(v.uk)}"></label>
+ </div>
+ <div class="row2">
+  <label>Präsens (er/sie/es)<input id="e_p3" required value="${esc(v.p3)}"><span class="hint">без префікса: fängt</span></label>
+  <label>Präteritum (er/sie/es)<input id="e_pt" required value="${esc(v.pt)}"><span class="hint">варіанти через /</span></label>
+  <label>Partizip II<input id="e_p2" required value="${esc(v.p2)}"></label>
+  <label>Допоміжне дієслово<select id="e_aux">${[['h','haben'],['s','sein'],['hs','haben (інколи sein)'],['sh','sein (інколи haben)']].map(([k,n])=>`<option value="${k}" ${v.aux===k?'selected':''}>${n}</option>`).join('')}</select></label>
+  <label>Konjunktiv II (er/sie/es)<input id="e_k2" required value="${esc(v.k2)}"></label>
+  <label>Imperativ (du), якщо нестандартний<input id="e_imp" value="${esc(v.imp||'')}" placeholder="автоматично"></label>
+ </div>
+ <label>Керування — кожен варіант з нового рядка: «конструкція — приклад»<textarea id="e_rek" rows="4">${esc(String(v.rek||'').split('|').map(s=>s.trim()).filter(Boolean).join('\n'))}</textarea></label>
+ <div class="note" id="e_prev"></div>
+ <div class="dfoot">
+  <button class="btn p" type="submit">Зберегти для всіх учнів</button>
+  ${id&&BASEMAP[id]&&OVER[id]?`<button class="btn g" type="button" id="e_reset">Повернути початковий варіант</button>`:''}
+  ${id?`<button class="btn bad" type="button" id="e_hide">${BASEMAP[id]?'Приховати дієслово':'Видалити дієслово'}</button>`:''}
+ </div></form>`;
+ showD(d);
+ const read=()=>({g:$('#e_g').value,inf:$('#e_inf').value.trim(),uk:$('#e_uk').value.trim(),p3:$('#e_p3').value.trim(),pt:$('#e_pt').value.trim(),p2:$('#e_p2').value.trim(),aux:$('#e_aux').value,k2:$('#e_k2').value.trim(),imp:$('#e_imp').value.trim(),rek:$('#e_rek').value.split('\n').map(s=>s.trim()).filter(Boolean).join(' | ')});
+ const prev=()=>{const x=read();if(!x.inf||!x.p3||!x.pt||!x.p2||!x.k2){$('#e_prev').textContent='Заповніть форми — тут з’явиться перевірка відмінювання.';return}
+  try{const c=conj(x);$('#e_prev').innerHTML=`<b>Перевірка:</b> Präsens: ${c.pres.map(esc).join(', ')} · Präteritum: ${c.prt.map(esc).join(', ')} · Perfekt: ${esc(c.perf[2])} · Imperativ: ${c.imp?esc(c.imp.du)+'!':'—'}`}catch{}};
+ $('#ef').addEventListener('input',prev);prev();
+ $('#ef').addEventListener('submit',async e=>{e.preventDefault();const x=read();x.id=id||vid(x.inf);
+  if(!id&&VMAP[x.id]){toast('Таке дієслово вже є');return}
+  try{await B.saveVerb({...x,t:Date.now()});toast('Збережено');closeD(d);refreshAll()}catch(err){toast('Не вдалося зберегти: '+(err?.message||err))}});
+ $('#e_reset')?.addEventListener('click',async()=>{try{await B.resetVerb(id);toast('Повернуто початковий варіант');closeD(d);refreshAll()}catch(err){toast('Помилка: '+(err?.message||err))}});
+ $('#e_hide')?.addEventListener('click',async()=>{try{if(BASEMAP[id])await B.saveVerb({id,deleted:true,inf:BASEMAP[id].inf,t:Date.now()});else await B.resetVerb(id);toast('Готово');closeD(d);refreshAll()}catch(err){toast('Помилка: '+(err?.message||err))}});
+}
+
+/* ===================== ТРЕНУВАННЯ: ПИТАННЯ ===================== */
+const FIELDS=[
+ {k:'uk',n:'Переклад',lv:1},{k:'inf',n:'Інфінітив за перекладом',lv:1},
+ {k:'p3',n:'Präsens',lv:2},{k:'pt',n:'Präteritum',lv:2},{k:'perf',n:'Perfekt',lv:2},
+ {k:'k1',n:'Konjunktiv I',lv:3},{k:'k2',n:'Konjunktiv II',lv:3},{k:'imp',n:'Imperativ',lv:3},{k:'conj',n:'Відмінювання за особами',lv:3}];
+const LEVELS=[
+ {k:1,n:'Легкий',d:'переклад',f:['uk','inf']},
+ {k:2,n:'Середній',d:'три основні форми',f:['p3','pt','perf']},
+ {k:3,n:'Складний',d:'усі часи й особи',f:['k1','k2','imp','conj']},
+ {k:4,n:'Усе разом',d:'від простого до складного',f:FIELDS.map(f=>f.k)}];
+const CT=[['praes','Präsens'],['prt','Präteritum'],['perf','Perfekt'],['plusq','Plusquamperfekt'],['fut1','Futur I'],['k1','Konjunktiv I'],['k2','Konjunktiv II']];
+function makeQ(v,k,t,p){
+ const c=C(v),I=dispInf(v),{pre}=parts(v);
+ if(k==='imp'&&!c.imp)k='pt';
+ switch(k){
+  case 'uk':return {v,k,prompt:I,say:I,sub:'Переклад українською',ans:v.uk,de:false};
+  case 'inf':return {v,k,prompt:v.uk,sub:'Інфінітив німецькою',ans:I,say:I,de:true,promptUk:true};
+  case 'p3':return {v,k,prompt:I,say:I,sub:'Präsens · er/sie/es',ans:c.pres[2],pron:'er',de:true};
+  case 'pt':return {v,k,prompt:I,say:I,sub:'Präteritum · er/sie/es',ans:altForms(v.pt,pre),pron:'er',de:true};
+  case 'perf':return {v,k,prompt:I,say:I,sub:'Perfekt · er/sie/es',ans:perfStr(v),pron:'er',de:true};
+  case 'k1':return {v,k,prompt:I,say:I,sub:'Konjunktiv I · er/sie/es',ans:c.k1[2],pron:'er',de:true};
+  case 'k2':return {v,k,prompt:I,say:I,sub:'Konjunktiv II · er/sie/es',ans:altForms(v.k2,pre),pron:'er',de:true};
+  case 'imp':return {v,k,prompt:I,say:I,sub:'Imperativ · du',ans:c.imp.du,de:true};
+  case 'conj':{
+   const tt=t??pick(CT)[0], pp=p??(Math.random()*6|0), tn=CT.find(x=>x[0]===tt)[1];
+   return {v,k,t:tt,p:pp,prompt:I,say:I,sub:`${tn} · ${PERS[pp]}`,ans:c[tt][pp],pron:PERS[pp].split('/')[0],de:true};
+  }
+ }
+}
+const PRON=/^(ich|du|er|sie|es|wir|ihr|er\/sie\/es|sie\/sie)\s+/;
+/* Варіанти написання: як є, без вмісту дужок, без самих дужок («починати(ся)» = «починати» = «починатися») */
+const VAR=s=>[...new Set([String(s),String(s).replace(/\(.*?\)/g,''),String(s).replace(/[()]/g,'')].map(x=>N(x).replace(PRON,'')).filter(Boolean))];
+function isRight(q,inp){
+ const A=VAR(inp);if(!A.length)return false;
+ const parts=[q.ans,...String(q.ans).split(q.k==='uk'?/[,;\/]/:/\//)];
+ const ok=parts.flatMap(VAR);
+ if(A.some(a=>ok.includes(a)))return true;
+ if(q.k==='uk')return A.some(a=>a.length>=4&&ok.some(x=>x.startsWith(a)));
+ return false;
+}
+function fakes(q){
+ const v=q.v,c=C(v),{pre,base}=parts(v),st=stemOf(base),P=x=>pre?x+' '+pre:x,a=c.a,o=[];
+ const p2w=(pre?pre:'')+'ge'+st+'t', p2s=first(v.p2);
+ switch(q.k){
+  case 'p3':o.push(P(st+(td(st)?'et':'t')),P(first(v.pt)+'t'));break;
+  case 'pt':o.push(P(st+'te'),P(st+'ete'),P(first(v.p3).replace(/t$/,'')));break;
+  case 'perf':o.push((a==='h'?'ist ':'hat ')+p2s,(a==='h'?'hat ':'ist ')+p2w,'hat '+(pre||'')+'ge'+st+'en');break;
+  case 'k1':o.push(c.pres[2],P(st+'t'));break;
+  case 'k2':o.push(P(first(v.pt)+'e'),c.prt[2],P(st+'te'));break;
+  case 'imp':o.push(P(st+'e'),P(first(v.p3)),P(st+'t'));break;
+  case 'conj':{const f=c[q.t];o.push(...f);break}
+  case 'inf':o.push(...shuffle(VERBS).filter(x=>x.id!==v.id).slice(0,3).map(dispInf));break;
+ }
+ return o;
+}
+function options(q,n=4){
+ const right=first(q.ans), seen=new Set(q.ans.split('/').map(N)), out=[right];
+ const add=x=>{const k=N(x);if(k&&!seen.has(k)&&out.length<n&&!isRight(q,x)){seen.add(k);out.push(x)}};
+ shuffle(fakes(q)).slice(0,q.k==='conj'?3:2).forEach(add);
+ for(const o of shuffle(VERBS)){if(out.length>=n)break;if(o.id===q.v.id)continue;const qq=makeQ(o,q.k,q.t,q.p);if(qq.k===q.k)add(first(qq.ans))}
+ return shuffle(out);
+}
+const mistake=(q,got)=>({q:`${q.prompt} · ${q.sub}`,right:first(q.ans),got:got||'—'});
+function speakAns(q){if($('#autoSay').checked&&q.de)say((q.pron?q.pron+' ':'')+first(q.ans))}
+
+/* ===================== ТРЕНУВАННЯ: ВИБІР ===================== */
+let TR=LS.get('tr',{src:'sel',lv:1,f:['uk','inf']});
+function pool(){
+ const s=TR.src;
+ if(s==='sel')return VERBS.filter(v=>SEL.has(v.id));
+ if(s==='all')return VERBS;
+ if(s.startsWith('g:'))return VERBS.filter(v=>v.g===s.slice(2));
+ if(s.startsWith('set:')){const st=SETS.find(x=>x.id===s.slice(4));return st?VERBS.filter(v=>st.verbs.includes(v.id)):[]}
+ return [];
+}
+const MODES=[
+ {k:'cards',n:'Картки',d:'Перегортайте й повторюйте',c:'linear-gradient(135deg,#2f62f5,#6a38e0)',i:'<rect x="6" y="10" width="28" height="22" rx="4" fill="none" stroke="#fff" stroke-width="3"/><rect x="12" y="4" width="28" height="22" rx="4" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>'},
+ {k:'learn',n:'Заучування',d:'Від вибору до письма',c:'linear-gradient(135deg,#0b9a95,#2f8af5)',i:'<path d="M6 30 18 18l7 7 13-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'},
+ {k:'test',n:'Тест',d:'Перевірка з оцінкою',c:'linear-gradient(135deg,#e88200,#e0283a)',i:'<rect x="9" y="5" width="26" height="34" rx="4" fill="none" stroke="#fff" stroke-width="3"/><path d="M15 16h14M15 23h14M15 30h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>'},
+ {k:'blocks',n:'Блоки',d:'Складіть форму з частин',c:'linear-gradient(135deg,#c92c86,#e88200)',i:'<rect x="4" y="22" width="16" height="16" rx="3" fill="#fff"/><rect x="22" y="22" width="16" height="16" rx="3" fill="rgba(255,255,255,.55)"/><rect x="13" y="4" width="16" height="16" rx="3" fill="rgba(255,255,255,.8)"/>'},
+ {k:'match',n:'Підбір',d:'Знайдіть пари на час',c:'linear-gradient(135deg,#6630c9,#c92c86)',i:'<circle cx="13" cy="22" r="9" fill="none" stroke="#fff" stroke-width="3"/><circle cx="29" cy="22" r="9" fill="rgba(255,255,255,.4)" stroke="#fff" stroke-width="3"/>'},
+ {k:'crystals',n:'Кристали',d:'Гра: ловіть правильні',c:'linear-gradient(135deg,#12143a,#3d2a8a 60%,#7a3cff)',i:'<path d="M22 3 37 14 22 41 7 14z" fill="rgba(255,255,255,.35)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M7 14h30M22 3v38" stroke="#fff" stroke-width="2"/>'}];
+function renderTrainSetup(){
+ const srcs=[['sel','Мій вибір',VERBS.filter(v=>SEL.has(v.id)).length],...SETS.map(s=>['set:'+s.id,'Набір: '+s.name,s.verbs.filter(id=>VMAP[id]).length]),...GROUPS.map(g=>['g:'+g.k,g.n,VERBS.filter(v=>v.g===g.k).length]),['all','Усі дієслова',VERBS.length]];
+ if(!srcs.some(s=>s[0]===TR.src))TR.src='sel';
+ $('#srcs').innerHTML=srcs.map(([k,n,c])=>`<button type="button" class="src ${TR.src===k?'on':''}" data-src="${esc(k)}"><b>${esc(n)}</b><small>${c} дієсл.</small></button>`).join('');
+ $('#lvls').innerHTML=LEVELS.map(l=>`<button type="button" class="lv ${TR.lv===l.k?'on':''}" data-lv="${l.k}">${l.n}<small>${l.d}</small></button>`).join('');
+ $('#flds').innerHTML=FIELDS.map(f=>`<button type="button" class="chip ${TR.f.includes(f.k)?'on':''}" data-fld="${f.k}">${f.n}</button>`).join('');
+ $('#modes').innerHTML=MODES.map(m=>`<button type="button" class="mode" data-mode="${m.k}" style="background:${m.c}"><svg viewBox="0 0 44 44">${m.i}</svg><b>${m.n}</b><span>${m.d}</span></button>`).join('');
+ LS.set('tr',TR);
+}
+let RUN=null;
+function startMode(k){
+ const p=pool();
+ if(!p.length){toast(TR.src==='sel'?'Спершу виберіть дієслова в таблиці (галочки) або інше джерело':'У цьому наборі немає дієслів');return}
+ if(!TR.f.length){toast('Оберіть, що саме вчити');return}
+ if(k==='match'&&p.length<3){toast('Для підбору потрібно щонайменше 3 дієслова');return}
+ const m=MODES.find(x=>x.k===k);
+ $('#trSetup').hidden=true;$('#trRun').hidden=false;$('#trTitle').textContent=m.n;
+ stopRun();
+ RUN={k,t0:Date.now(),stop:null};
+ ({cards:mCards,learn:mLearn,test:mTest,blocks:mBlocks,match:mMatch,crystals:mCrystals})[k](p,[...TR.f]);
+ window.scrollTo({top:0});
+}
+function stopRun(){if(RUN?.stop)RUN.stop();RUN=null}
+function backToSetup(){stopRun();$('#trRun').hidden=true;$('#trSetup').hidden=false;renderTrainSetup()}
+function finish(o){
+ const dur=Math.round((Date.now()-(RUN?.t0||Date.now()))/1000), pct=o.total?Math.round(o.score/o.total*100):0;
+ const k=RUN?.k||o.mode;
+ B.log({type:'train',mode:MODES.find(m=>m.k===k)?.n||k,fields:TR.f.map(f=>FIELDS.find(x=>x.k===f)?.n).join(', '),n:o.n||0,score:o.score,total:o.total,pct,dur,mist:(o.mist||[]).slice(0,20).map(m=>`${m.q}: ${m.right} (відповідь: ${m.got})`)});
+ const st=$('#stage');
+ st.innerHTML=`<div class="qcard res"><div class="qsub">Результат</div><div class="big" style="color:${pct>=80?'var(--good)':pct>=50?'var(--aux)':'var(--bad)'}">${o.label||pct+'%'}</div>
+ <p>${esc(o.text||`Правильно: ${o.score} з ${o.total}`)} · час: ${Math.floor(dur/60)} хв ${dur%60} с</p>
+ ${o.mist?.length?`<h3>Помилки</h3><ul class="mlist">${o.mist.map(m=>`<li>${esc(m.q)}<br>ваша відповідь: <span class="w">${esc(m.got)}</span> → правильно: <span class="r">${esc(m.right)}</span></li>`).join('')}</ul>`:'<p class="r" style="color:var(--good);font-weight:700">Без помилок!</p>'}
+ <div class="dfoot"><button class="btn p" type="button" id="again">Ще раз</button><button class="btn g" type="button" id="back2">Інший режим</button></div></div>`;
+ $('#again').onclick=()=>startMode(k);$('#back2').onclick=backToSetup;
+}
+
+/* ---------- Картки ---------- */
+function mCards(p,fields){
+ let deck=shuffle(p),i=0,fl=false,known=new Set(),dir=LS.get('cdir','de');
+ const st=$('#stage');
+ const draw=()=>{
+  if(i>=deck.length){const left=deck.filter(v=>!known.has(v.id));
+   finish({score:known.size,total:deck.length,n:deck.length,text:`Знаю: ${known.size} з ${deck.length}`});
+   if(left.length){const b=document.createElement('button');b.className='btn';b.type='button';b.textContent=`Повторити ті, що ще вчу (${left.length})`;b.onclick=()=>{RUN={k:'cards',t0:Date.now()};mCardsDeck(left)};$('#stage .dfoot').prepend(b)}
+   return}
+  const v=deck[i],c=C(v),I=dispInf(v),{pre}=parts(v);
+  const front=dir==='de'?`<b>${esc(I)}</b><div style="margin-top:8px">${sayBtn(I,'big')}</div>`:`<b style="font-size:clamp(28px,6vw,42px)">${esc(v.uk)}</b>`;
+  const back=`<div style="font-size:30px;font-weight:800;color:var(--strong)">${esc(I)} ${sayBtn(I)}</div><div class="uk">${esc(v.uk)}</div>
+   <div class="fl"><span class="kf" style="background:var(--praes);color:var(--praes-i)">${esc(c.pres[2])}</span><span class="kf" style="background:var(--prt);color:var(--prt-i)">${esc(altForms(v.pt,pre))}</span><span class="kf" style="background:var(--perf);color:var(--perf-i)">${esc(c.perf[2])}</span></div>
+   ${v.rek?`<div class="note" style="margin-top:6px"><b>${esc(v.rek.split('|')[0].split(' — ')[0])}</b></div>`:''}
+   ${sayBtn(`${I}, ${c.pres[2]}, ${c.prt[2]}, ${c.perf[2]}`,'big')}`;
+  st.innerHTML=`<div class="prog"><i style="width:${i/deck.length*100}%"></i></div>
+  <div class="cardwrap"><div class="fcard ${fl?'flip':''}" id="fc" tabindex="0" role="button" aria-label="Перевернути картку"><div class="face front">${front}<div class="hint2">натисніть, щоб перевернути</div></div><div class="face back">${back}</div></div></div>
+  <div class="cardnav"><button class="btn g" type="button" id="cPrev" aria-label="Попередня">←</button><b>${i+1} / ${deck.length}</b><button class="btn g" type="button" id="cNext" aria-label="Наступна">→</button></div>
+  <div class="cardnav"><button class="btn bad" type="button" id="cNo">Ще вчу</button><button class="btn good" type="button" id="cYes">Знаю</button></div>
+  <div class="cardnav"><button class="btn g sm" type="button" id="cDir">Спершу: ${dir==='de'?'німецькою':'українською'}</button><button class="btn g sm" type="button" id="cMix">Перемішати</button><span class="note">Знаю: ${known.size}</span></div>`;
+  $('#fc').onclick=e=>{if(e.target.closest('.say'))return;fl=!fl;$('#fc').classList.toggle('flip',fl)};
+  $('#cPrev').onclick=()=>{if(i>0){i--;fl=false;draw()}};
+  $('#cNext').onclick=()=>{i++;fl=false;draw()};
+  $('#cYes').onclick=()=>{known.add(v.id);i++;fl=false;draw()};
+  $('#cNo').onclick=()=>{known.delete(v.id);i++;fl=false;draw()};
+  $('#cDir').onclick=()=>{dir=dir==='de'?'uk':'de';LS.set('cdir',dir);fl=false;draw()};
+  $('#cMix').onclick=()=>{deck=shuffle(deck);i=0;fl=false;draw()};
+ };
+ const key=e=>{if(!$('#fc')||e.target.closest('input,textarea'))return;if(e.key===' '){e.preventDefault();$('#fc').click()}else if(e.key==='ArrowRight')$('#cNext').click();else if(e.key==='ArrowLeft')$('#cPrev').click()};
+ document.addEventListener('keydown',key);RUN.stop=()=>document.removeEventListener('keydown',key);
+ function mCardsDeck(d){deck=shuffle(d);i=0;known=new Set();draw()}
+ draw();
+}
+
+/* ---------- Заучування ---------- */
+function mLearn(p,fields){
+ const fl=FIELDS.filter(f=>fields.includes(f.k));
+ const per=Math.max(3,Math.floor(36/fl.length)), verbs=shuffle(p).slice(0,per);
+ const items=[];for(const f of fl)for(const v of shuffle(verbs))items.push({v,k:f.k,s:0,miss:false});
+ let queue=[...items],done=0,mist=[],cur,q;
+ const st=$('#stage');
+ const next=()=>{
+  if(!queue.length){finish({score:items.filter(x=>!x.miss).length,total:items.length,n:verbs.length,mist});return}
+  cur=queue.shift();q=makeQ(cur.v,cur.k);const mc=cur.s===0;
+  const inLearn=items.filter(x=>x.s===1).length;
+  st.innerHTML=`<div class="stats"><span class="stat"><b>${items.length-done-inLearn}</b>нові</span><span class="stat"><b>${inLearn}</b>вивчаються</span><span class="stat"><b>${done}</b>вивчено</span></div>
+  <div class="prog"><i style="width:${(done+inLearn*.5)/items.length*100}%"></i></div>
+  <div class="qcard"><div class="qsub">${esc(q.sub)} · ${mc?'оберіть відповідь':'напишіть відповідь'}</div>
+  <div class="qprompt">${esc(q.prompt)} ${q.promptUk?'':sayBtn(q.prompt)}</div>
+  ${mc?`<div class="opts">${options(q).map((o,i)=>`<button type="button" class="opt" data-o="${esc(o)}"><span class="k">${i+1}</span>${esc(o)}</button>`).join('')}</div>`
+   :`<form class="inrow" id="lf"><input id="li" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${q.k==='uk'?'переклад':'форма дієслова'}"><button class="btn p" type="submit">Перевірити</button><button class="btn g" type="button" id="dk">Не знаю</button></form>${q.k!=='uk'?'<div class="umls">'+['ä','ö','ü','ß'].map(c=>`<button type="button" data-ch="${c}">${c}</button>`).join('')+'</div>':''}`}
+  <div class="fb" id="fb"></div></div>`;
+  if(mc){$$('.opt').forEach(b=>b.onclick=()=>answer(isRight(q,b.dataset.o),b.dataset.o,b))}
+  else{const inp=$('#li');inp.focus();$('#lf').onsubmit=e=>{e.preventDefault();if(inp.value.trim())answer(isRight(q,inp.value),inp.value.trim())};$('#dk').onclick=()=>answer(false,'');
+   $$('.umls button').forEach(b=>b.onclick=()=>{inp.value+=b.dataset.ch;inp.focus()})}
+ };
+ const answer=(ok,got,btn)=>{
+  speakAns(q);
+  if(btn){$$('.opt').forEach(b=>{b.disabled=true;if(isRight(q,b.dataset.o))b.classList.add('good')});if(!ok)btn.classList.add('bad')}
+  else{const inp=$('#li');inp.disabled=true;inp.classList.add(ok?'good':'bad');$('#lf').querySelectorAll('button').forEach(b=>b.disabled=true)}
+  if(ok){cur.s++;if(cur.s>=2)done++;else queue.splice(Math.min(queue.length,2+(Math.random()*4|0)),0,cur);
+   $('#fb').innerHTML=`<span class="r">Правильно!</span> ${esc(first(q.ans))}`;setTimeout(next,btn?800:1000)}
+  else{if(!cur.miss){cur.miss=true;mist.push(mistake(q,got))}cur.s=0;queue.splice(Math.min(queue.length,2),0,cur);
+   $('#fb').innerHTML=`<span class="w">Помилка.</span> Правильно: <span class="r">${esc(q.ans)}</span> ${q.de?sayBtn((q.pron?q.pron+' ':'')+first(q.ans)):''}<div class="next"><button class="btn p" type="button" id="nx">Далі (Enter)</button></div>`;
+   $('#nx').onclick=next;$('#nx').focus()}
+ };
+ const key=e=>{if(/^[1-4]$/.test(e.key)&&!e.target.closest('input')){const b=$$('.opt')[e.key-1];if(b&&!b.disabled)b.click()}};
+ document.addEventListener('keydown',key);RUN.stop=()=>document.removeEventListener('keydown',key);
+ next();
+}
+
+/* ---------- Тест ---------- */
+function mTest(p,fields){
+ const st=$('#stage');
+ st.innerHTML=`<div class="qcard"><h3 style="margin-bottom:12px">Налаштування тесту</h3><form class="form" id="tf" style="padding:0">
+ <label>Кількість питань<select id="t_n"><option>10</option><option selected>15</option><option>20</option><option>30</option></select></label>
+ <div><b>Типи питань</b><div class="chips">${[['mc','Вибір відповіді'],['tf','Правильно / неправильно'],['wr','Письмова відповідь']].map(([k,n])=>`<label class="chip on" style="display:inline-flex;gap:6px;align-items:center"><input type="checkbox" value="${k}" checked> ${n}</label>`).join('')}</div></div>
+ <button class="btn p" type="submit">Почати тест</button></form></div>`;
+ $('#tf').onsubmit=e=>{e.preventDefault();const n=+$('#t_n').value,kinds=$$('#tf input[type=checkbox]:checked').map(x=>x.value);if(!kinds.length){toast('Оберіть хоча б один тип');return}build(n,kinds)};
+ function build(n,kinds){
+  RUN.t0=Date.now();
+  const fl=FIELDS.filter(f=>fields.includes(f.k)).sort((a,b)=>a.lv-b.lv);const qs=[];
+  for(let i=0;i<n;i++){const v=pick(p),f=fl[Math.floor(i/n*fl.length)].k;const q=makeQ(v,f);q.kind=pick(kinds);
+   if(q.kind==='mc')q.opts=options(q);
+   if(q.kind==='tf'){q.truth=Math.random()<.5;q.shown=q.truth?first(q.ans):options(q,2).find(o=>!isRight(q,o))||first(q.ans);if(isRight(q,q.shown))q.truth=true}
+   qs.push(q)}
+  st.innerHTML=`<form id="tform">${qs.map((q,i)=>`<div class="tq" id="tq${i}"><h4><span class="n">${i+1}.</span>${q.kind==='tf'?`${esc(q.prompt)} — ${esc(q.sub)}: <u>${esc(q.shown)}</u>`:`${esc(q.prompt)} <span class="note">· ${esc(q.sub)}</span>`}</h4>
+   ${q.kind==='mc'?q.opts.map(o=>`<label class="o"><input type="radio" name="q${i}" value="${esc(o)}">${esc(o)}</label>`).join(''):
+     q.kind==='tf'?`<label class="o"><input type="radio" name="q${i}" value="1">Правильно</label><label class="o"><input type="radio" name="q${i}" value="0">Неправильно</label>`:
+     `<input type="text" name="q${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${q.k==='uk'?'переклад':'форма дієслова'}">`}
+   <div class="corr" hidden></div></div>`).join('')}
+   <div class="dfoot"><button class="btn p" type="submit">Перевірити тест</button></div></form>`;
+  $('#tform').onsubmit=e=>{e.preventDefault();let score=0;const mist=[];
+   qs.forEach((q,i)=>{const box=$('#tq'+i);let ok=false,got='';
+    if(q.kind==='wr'){const inp=box.querySelector('input');got=inp.value.trim();ok=isRight(q,got);inp.classList.add(ok?'good':'bad');inp.readOnly=true}
+    else{const ch=box.querySelector('input:checked');got=ch?ch.parentElement.textContent.trim():'';
+     if(q.kind==='mc'){ok=!!ch&&isRight(q,ch.value);box.querySelectorAll('label.o').forEach(l=>{const inp=l.querySelector('input');if(isRight(q,inp.value))l.classList.add('good');else if(inp.checked)l.classList.add('bad');inp.disabled=true})}
+     else{ok=!!ch&&(ch.value==='1')===q.truth;box.querySelectorAll('label.o').forEach(l=>{const inp=l.querySelector('input');if((inp.value==='1')===q.truth)l.classList.add('good');else if(inp.checked)l.classList.add('bad');inp.disabled=true})}}
+    box.classList.add(ok?'good':'bad');
+    if(ok)score++;else{mist.push(mistake(q,got));const c=box.querySelector('.corr');c.hidden=false;c.textContent='Правильно: '+q.ans}});
+   const res=document.createElement('div');st.prepend(res);
+   const pct=Math.round(score/qs.length*100), mark=Math.max(1,Math.round(pct/100*12));
+   const old=st.innerHTML;finish({score,total:qs.length,n:p.length,mist,label:`${pct}%`,text:`Правильно: ${score} з ${qs.length} · оцінка за 12-бальною шкалою: ${mark}`});
+   const rv=document.createElement('div');rv.innerHTML='<h3 style="margin:22px 0 10px">Перевірені відповіді</h3>'+old;rv.querySelector('.dfoot')?.remove();rv.querySelectorAll('input').forEach(x=>x.disabled=true);st.appendChild(rv);
+  };
+ }
+}
+
+/* ---------- Блоки ---------- */
+function mBlocks(p,fields){
+ let fl=fields.filter(f=>f!=='uk');if(!fl.length)fl=['inf'];
+ const rounds=10,qs=[];for(let i=0;i<rounds;i++)qs.push(makeQ(pick(p),fl[Math.floor(i/rounds*fl.length)]));
+ let i=0,score=0,mist=[];const st=$('#stage');
+ const COL=['#2f62f5','#e88200','#0b9a95','#c92c86','#6630c9','#e0283a','#109c56'];
+ const chunk=s=>{const out=[];s.split(' ').forEach((w,wi)=>{let j=0;while(j<w.length){const n=Math.min(w.length-j,w.length-j<=3?w.length-j:2+(Math.random()*2|0));out.push({t:w.slice(j,j+n),ws:j===0&&wi>0});j+=n}});return out};
+ const draw=()=>{
+  if(i>=qs.length){finish({score,total:qs.length,n:p.length,mist});return}
+  const q=qs[i],right=first(q.ans);
+  let parts_=chunk(right);
+  const ex=[];for(const f of shuffle(fakes(q)))for(const c of chunk(first(f)))if(ex.length<3&&!parts_.some(x=>x.t===c.t)&&!ex.some(x=>x.t===c.t))ex.push({t:c.t,ws:false,fake:true});
+  const all=shuffle([...parts_,...ex]).map((c,j)=>({...c,j,col:COL[j%COL.length]}));
+  let built=[];
+  st.innerHTML=`<div class="prog"><i style="width:${i/qs.length*100}%"></i></div><div class="qcard"><div class="qsub">${esc(q.sub)} · складіть з блоків (${i+1}/${qs.length})</div>
+  <div class="qprompt">${esc(q.prompt)} ${q.promptUk?'':sayBtn(q.prompt)}</div>
+  <div class="slot" id="slot" aria-live="polite"></div><div class="bpool" id="bp">${all.map(c=>`<button type="button" class="blk" data-j="${c.j}" style="background:${c.col}">${esc(c.t)}</button>`).join('')}</div>
+  <div class="dfoot"><button class="btn p" type="button" id="bChk">Перевірити</button><button class="btn g" type="button" id="bClr">Очистити</button></div><div class="fb" id="fb"></div></div>`;
+  const val=()=>built.map((j,k)=>{const c=all[j];return (k>0&&c.ws?' ':'')+c.t}).join('');
+  const sync=()=>{$('#slot').innerHTML=built.map((j,k)=>`<button type="button" class="blk ${k>0&&all[j].ws?'sp':''}" data-r="${k}" style="background:${all[j].col}">${esc(all[j].t)}</button>`).join('');$$('#bp .blk').forEach(b=>b.classList.toggle('used',built.includes(+b.dataset.j)));
+   $$('#slot .blk').forEach(b=>b.onclick=()=>{built.splice(+b.dataset.r,1);sync()})};
+  $$('#bp .blk').forEach(b=>b.onclick=()=>{if(!built.includes(+b.dataset.j)){built.push(+b.dataset.j);sync()}});
+  $('#bClr').onclick=()=>{built=[];sync()};
+  $('#bChk').onclick=()=>{const got=val();const ok=N(got).replace(/ /g,'')===N(right).replace(/ /g,'')||isRight(q,got);
+   $('#slot').classList.add(ok?'good':'bad');$('#bChk').disabled=true;$('#bClr').disabled=true;$$('.blk').forEach(b=>b.disabled=true);speakAns(q);
+   if(ok){score++;$('#fb').innerHTML=`<span class="r">Правильно!</span>`;setTimeout(()=>{i++;draw()},900)}
+   else{mist.push(mistake(q,got));$('#fb').innerHTML=`<span class="w">Помилка:</span> ${esc(got||'—')} → правильно: <span class="r">${esc(q.ans)}</span><div class="next"><button class="btn p" type="button" id="nx">Далі</button></div>`;$('#nx').onclick=()=>{i++;draw()};$('#nx').focus()}};
+  sync();
+ };
+ draw();
+}
+
+/* ---------- Підбір ---------- */
+function mMatch(p,fields){
+ const k=['uk','pt','perf','p3','k2','imp'].find(f=>fields.includes(f))||'uk';
+ const vs=shuffle(p).slice(0,6);let miss=0,found=0,sel=null,pen=0;const mist=[];
+ const tiles=shuffle(vs.flatMap(v=>{const q=makeQ(v,k);return [{id:v.id,t:dispInf(v),de:true},{id:v.id,t:k==='uk'?v.uk:first(q.ans),de:k!=='uk',sub:q.sub,q}]}));
+ const st=$('#stage');const t0=performance.now();
+ st.innerHTML=`<div class="runbar"><span class="stat"><b id="mt">0.0</b>с</span><span class="note">З’єднайте інфінітив з: ${esc(FIELDS.find(f=>f.k===k).n)}. Помилка — +1 с.</span></div><div class="mgrid">${tiles.map((x,i)=>`<button type="button" class="tile ${x.de&&i>=0&&x.t===dispInf(VMAP[x.id])?'de':''}" data-i="${i}">${esc(x.t)}</button>`).join('')}</div>`;
+ const tm=setInterval(()=>{const e=$('#mt');if(e)e.textContent=((performance.now()-t0)/1000+pen).toFixed(1)},100);
+ RUN.stop=()=>clearInterval(tm);
+ $$('.tile').forEach(b=>b.onclick=()=>{
+  const x=tiles[+b.dataset.i];if(b.classList.contains('done'))return;
+  if(x.de)say(x.t);
+  if(!sel){sel=b;b.classList.add('sel');return}
+  if(sel===b){b.classList.remove('sel');sel=null;return}
+  const y=tiles[+sel.dataset.i];
+  if(y.id===x.id){sel.classList.add('done');b.classList.add('done');sel=null;found++;
+   if(found===vs.length){clearInterval(tm);const sec=((performance.now()-t0)/1000+pen);const best=LS.get('best_'+k,null);if(!best||sec<best)LS.set('best_'+k,sec);
+    finish({score:vs.length,total:vs.length+miss,n:vs.length,mist,label:sec.toFixed(1)+' с',text:`Помилок: ${miss}${best?` · рекорд: ${Math.min(best,sec).toFixed(1)} с`:' · новий рекорд!'}`})}}
+  else{miss++;pen+=1;const a=sel;[a,b].forEach(z=>{z.classList.remove('sel');z.classList.add('bad')});
+   const de=x.de&&x.t===dispInf(VMAP[x.id])?x:y;const v=VMAP[de.id];const q=makeQ(v,k);if(mist.length<12)mist.push(mistake(q,(de===x?y:x).t));
+   setTimeout(()=>{a.classList.remove('bad');b.classList.remove('bad')},600);sel=null}
+ });
+}
+
+/* ---------- Кристали ---------- */
+function mCrystals(p,fields){
+ const st=$('#stage');
+ st.innerHTML=`<div class="arena" id="ar"><div class="qbar"><div><div class="note" style="color:#c9cdf5" id="cs"></div><b id="cq"></b></div><div class="hud"><span id="cl"></span><span id="cp">0</span></div></div><div id="cw"></div><div class="flash" id="cf"></div>
+ <div class="msg" id="cm"><div><h2 style="font-size:30px;margin-bottom:8px">Кристали</h2><p>Кристали з відповідями падають униз. Натискайте на правильний, поки він не впав.<br>3 життя. Чим більше балів — тим швидше.</p><button class="btn p" type="button" id="cgo">Почати</button></div></div></div>`;
+ let lives=3,score=0,asked=0,q=null,cr=[],raf=0,last=0,mist=[],busy=false,alive=true;
+ const ar=$('#ar'),cw=$('#cw');
+ const hud=()=>{$('#cl').textContent='♥'.repeat(lives)+'♡'.repeat(3-lives);$('#cp').textContent=score+' балів'};
+ const newQ=()=>{
+  cw.innerHTML='';cr=[];busy=false;
+  q=makeQ(pick(p),pick(fields));asked++;
+  $('#cs').textContent=q.sub;$('#cq').textContent=q.prompt;
+  const opts=options(q,4),W=ar.clientWidth;
+  opts.forEach((o,i)=>{const b=document.createElement('button');b.type='button';b.className='cry';b.textContent=o;
+   const lane=W/4;b.style.left=(i*lane+lane*.04)+'px';b.style.width=(lane*.92)+'px';
+   const c={el:b,y:-90-Math.random()*160,ok:isRight(q,o),o};cr.push(c);
+   b.onpointerdown=e=>{e.preventDefault();hit(c)};cw.appendChild(b)});
+ };
+ const hit=c=>{
+  if(busy||!alive)return;
+  if(c.ok){busy=true;score++;c.el.classList.add('pop');speakAns(q);hud();setTimeout(newQ,350)}
+  else{c.el.classList.add('bad');lives--;mist.push(mistake(q,c.o));flash(`${q.prompt}: ${first(q.ans)}`);hud();c.el.disabled=true;if(lives<=0)end()}
+ };
+ const flash=t=>{$('#cf').innerHTML=`<span>${esc(t)}</span>`;clearTimeout(flash.h);flash.h=setTimeout(()=>$('#cf').innerHTML='',1800)};
+ const loop=ts=>{
+  if(!alive)return;const dt=Math.min(.05,(ts-(last||ts))/1000);last=ts;
+  const H=ar.clientHeight,sp=38+score*3.5;
+  for(const c of cr){c.y+=sp*dt;c.el.style.transform=`translateY(${c.y}px)`;
+   if(c.ok&&!busy&&c.y>H){busy=true;lives--;mist.push(mistake(q,'не встигли'));flash('Не встигли! '+q.prompt+': '+first(q.ans));hud();if(lives<=0){end();return}setTimeout(newQ,500)}}
+  raf=requestAnimationFrame(loop);
+ };
+ const end=()=>{alive=false;cancelAnimationFrame(raf);setTimeout(()=>finish({score,total:score+mist.length,n:p.length,mist,label:score+' балів',text:`Зловлено правильних: ${score} · помилок: ${mist.length}`}),700)};
+ const vis=()=>{if(document.hidden){cancelAnimationFrame(raf)}else if(alive&&q){last=0;raf=requestAnimationFrame(loop)}};
+ document.addEventListener('visibilitychange',vis);
+ RUN.stop=()=>{alive=false;cancelAnimationFrame(raf);document.removeEventListener('visibilitychange',vis)};
+ hud();
+ $('#cgo').onclick=()=>{$('#cm').remove();RUN.t0=Date.now();newQ();raf=requestAnimationFrame(loop)};
+}
+
+/* ===================== ВЧИТЕЛЬ ===================== */
+let TT='log',LOGS=null,LF={per:'all',cls:'',q:''};
+function renderTeacher(){
+ $$('#ttabs button').forEach(b=>b.classList.toggle('on',b.dataset.tt===TT));
+ const el=$('#tt');
+ if(!TEACH){el.innerHTML='<div class="panel">Цей розділ доступний лише вчителю.</div>';return}
+ if(TT==='log')renderLog();
+ else if(TT==='verbs'){
+  const ed=Object.values(OVER).sort((a,b)=>(b.t||0)-(a.t||0));
+  el.innerHTML=`<div class="panel"><h3>Редагування дієслів</h3><p class="note">Щоб змінити будь-яке дієслово (переклад, форми, керування), натисніть ✎ біля нього в таблиці або «Редагувати» в його картці. Зміни одразу бачать усі учні.</p>
+  <div class="dfoot"><button class="btn p" type="button" id="addV">+ Додати нове дієслово</button></div></div>
+  <div class="panel"><h3>Змінені та додані (${ed.length})</h3>${ed.length?`<div class="setl">${ed.map(o=>`<div class="it"><b>${esc(String(o.inf||o.id).replace('|',''))}</b><span class="note">${o.deleted?'приховано':BASEMAP[o.id]?'змінено':'додано'} · ${o.t?fmtDT(o.t):''}</span>${o.deleted?'':`<button class="btn sm" type="button" data-edit="${esc(o.id)}">✎</button>`}<button class="btn g sm" type="button" data-reset="${esc(o.id)}">${BASEMAP[o.id]?'Повернути початковий':'Видалити'}</button></div>`).join('')}</div>`:'<p class="note">Поки що змін немає.</p>'}</div>`;
+  $('#addV').onclick=()=>editVerb(null);
+ }else if(TT==='sets'){
+  el.innerHTML=`<div class="panel"><h3>Новий набір із вибраних дієслів</h3><p class="note">Поставте галочки біля дієслів у таблиці, потім збережіть їх як набір — учні побачать його в розділі «Тренування».</p>
+  <form class="inrow" id="setf"><input id="setn" placeholder="Назва набору, напр. «7-А, тиждень 12»" maxlength="60"><button class="btn p" type="submit">Зберегти вибрані (${SEL.size})</button></form></div>
+  <div class="panel"><h3>Набори для учнів (${SETS.length})</h3>${SETS.length?`<div class="setl">${SETS.map(s=>`<div class="it"><b>${esc(s.name)}</b><span class="note">${s.verbs.length} дієсл.: ${esc(s.verbs.slice(0,8).map(id=>VMAP[id]?dispInf(VMAP[id]):id).join(', '))}${s.verbs.length>8?'…':''}</span><button class="btn sm" type="button" data-loadset="${esc(s.id)}">Показати у виборі</button><button class="btn g sm" type="button" data-delset="${esc(s.id)}">Видалити</button></div>`).join('')}</div>`:'<p class="note">Наборів ще немає.</p>'}</div>`;
+  $('#setf').onsubmit=async e=>{e.preventDefault();const n=$('#setn').value.trim();if(!n){toast('Вкажіть назву');return}if(!SEL.size){toast('Спершу виберіть дієслова в таблиці');return}
+   try{await B.saveSet({id:'s'+Date.now().toString(36),name:n,verbs:[...SEL],t:Date.now()});toast('Набір збережено');renderTeacher()}catch(err){toast('Помилка: '+(err?.message||err))}};
+ }else{
+  const m={claude:'Програма працює в Claude: журнал учнів і ваші правки зберігаються в спільній базі цієї сторінки.',script:'Програма підключена до Google Таблиці (Apps Script): журнал і правки зберігаються у вашій таблиці.',local:'Програма відкрита як файл без підключення: журнал і правки зберігаються лише на цьому пристрої. Щоб бачити учнів, розмістіть її в Claude або підключіть Google Таблицю (див. інструкцію).'};
+  el.innerHTML=`<div class="panel"><h3>Підключення</h3><p>${m[B.mode]}</p>
+  ${B.mode==='claude'?`<p class="note"><b>Як дати доступ учням.</b> На сторінці програми в Claude натисніть «Поділитися» та запросіть учнів. Щоб їхні заняття записувалися в журнал, учні повинні мати право взаємодіяти зі сторінкою (не лише перегляд). Перед першим заняттям кожен учень вводить ім’я та клас.</p>`:''}
+  ${B.mode!=='claude'?`<div class="dfoot"><button class="btn g" type="button" id="tOut">Вийти з режиму вчителя</button></div>`:''}</div>`;
+  $('#tOut')?.addEventListener('click',()=>{TEACH=false;sessionStorage.removeItem('dv_tl');sessionStorage.removeItem('dv_pin');B.pin='';refreshAll();location.hash='table'});
+ }
+}
+async function renderLog(force){
+ const el=$('#tt');
+ if(!LOGS||force){el.innerHTML='<div class="panel">Завантажую журнал…</div>';try{LOGS=await B.teacherLogs()}catch(e){el.innerHTML=`<div class="panel">Не вдалося завантажити журнал: ${esc(e?.message||e)}</div>`;return}}
+ const since=LF.per==='day'?new Date().setHours(0,0,0,0):LF.per==='week'?Date.now()-7*864e5:LF.per==='month'?Date.now()-30*864e5:0;
+ const classes=[...new Set(LOGS.map(p=>p.cls).filter(Boolean))].sort();
+ const rows=LOGS.map(p=>{const ev=(p.events||[]).filter(e=>e.t>=since).sort((a,b)=>b.t-a.t);const tr=ev.filter(e=>e.type==='train');
+   return {...p,ev,opens:ev.filter(e=>e.type==='open').length,trains:tr.length,avg:tr.length?Math.round(tr.reduce((s,e)=>s+(+e.pct||0),0)/tr.length):null,lastT:ev[0]?.t||null,firstT:ev.length?ev[ev.length-1].t:null}})
+  .filter(p=>p.ev.length&&(!LF.cls||p.cls===LF.cls)&&(!LF.q||N(p.name).includes(N(LF.q)))).sort((a,b)=>b.lastT-a.lastT);
+ const allEv=rows.flatMap(r=>r.ev), trs=allEv.filter(e=>e.type==='train');
+ const pc=x=>x==null?'—':`<span class="pct ${x>=80?'hi':x>=50?'mid':'lo'}">${x}%</span>`;
+ el.innerHTML=`<div class="filters">
+  <select id="lf_per" aria-label="Період">${[['day','Сьогодні'],['week','7 днів'],['month','30 днів'],['all','Увесь час']].map(([k,n])=>`<option value="${k}" ${LF.per===k?'selected':''}>${n}</option>`).join('')}</select>
+  <select id="lf_cls" aria-label="Клас"><option value="">Усі класи</option>${classes.map(c=>`<option ${LF.cls===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+  <input id="lf_q" placeholder="Пошук учня" value="${esc(LF.q)}">
+  <button class="btn g" type="button" id="lf_r">Оновити</button><button class="btn g" type="button" id="lf_csv">Копіювати як таблицю</button></div>
+ <div class="kpis"><div class="kpi"><b>${rows.length}</b><span>учнів займалися</span></div><div class="kpi"><b>${allEv.filter(e=>e.type==='open').length}</b><span>входів у програму</span></div><div class="kpi"><b>${trs.length}</b><span>тренувань</span></div><div class="kpi"><b>${trs.length?Math.round(trs.reduce((s,e)=>s+(+e.pct||0),0)/trs.length)+'%':'—'}</b><span>середній результат</span></div></div>
+ <div class="panel scroll">${rows.length?`<table class="lt"><thead><tr><th>Учень</th><th>Клас</th><th>Перший вхід</th><th>Останній вхід</th><th>Входів</th><th>Тренувань</th><th>Середній результат</th></tr></thead><tbody>
+ ${rows.map((r,i)=>`<tr class="st" data-ri="${i}"><td><b>${esc(r.name||'—')}</b></td><td>${esc(r.cls||'')}</td><td>${r.firstT?fmtDT(r.firstT):''}</td><td>${r.lastT?fmtDT(r.lastT):''}</td><td>${r.opens}</td><td>${r.trains}</td><td>${pc(r.avg)}</td></tr>
+ <tr class="det" id="det${i}" hidden><td colspan="7"><table class="lt"><thead><tr><th>Коли</th><th>Що</th><th>Результат</th><th>Тривалість</th><th>Помилки</th></tr></thead><tbody>${r.ev.map(e=>`<tr><td>${fmtDT(e.t)}</td><td>${e.type==='open'?'Відкрив(ла) програму':esc(e.mode)+(e.fields?`<div class="note">${esc(e.fields)}</div>`:'')}</td><td>${e.type==='train'?pc(+e.pct)+` <span class="note">${esc(e.score)}/${esc(e.total)}</span>`:''}</td><td>${e.dur?Math.floor(e.dur/60)+' хв '+e.dur%60+' с':''}</td><td class="mist">${esc(Array.isArray(e.mist)?e.mist.join('\n'):e.mist||'')}</td></tr>`).join('')}</tbody></table></td></tr>`).join('')}
+ </tbody></table>`:'<p class="note">За цей період записів немає. Записи з’являються, коли учні відкривають програму й тренуються.</p>'}</div>`;
+ $('#lf_per').onchange=e=>{LF.per=e.target.value;renderLog()};$('#lf_cls').onchange=e=>{LF.cls=e.target.value;renderLog()};
+ $('#lf_q').oninput=e=>{LF.q=e.target.value;clearTimeout(renderLog.h);renderLog.h=setTimeout(()=>{renderLog();const i=$('#lf_q');i.focus();i.setSelectionRange(i.value.length,i.value.length)},350)};
+ $('#lf_r').onclick=()=>renderLog(true);
+ $$('tr.st').forEach(t=>t.onclick=()=>{const d=$('#det'+t.dataset.ri);d.hidden=!d.hidden});
+ $('#lf_csv').onclick=async()=>{const L=[['Учень','Клас','Дата і час','Дія','Результат %','Правильно','Усього','Тривалість, с','Помилки']];
+  for(const r of rows)for(const e of r.ev)L.push([r.name,r.cls,fmtDT(e.t),e.type==='open'?'вхід':e.mode,e.pct??'',e.score??'',e.total??'',e.dur??'',Array.isArray(e.mist)?e.mist.join('; '):e.mist||'']);
+  try{await navigator.clipboard.writeText(L.map(r=>r.map(x=>String(x??'').replace(/\t|\n/g,' ')).join('\t')).join('\n'));toast('Скопійовано — вставте в Excel або Google Таблиці')}catch{toast('Не вдалося скопіювати')}};
+}
+
+/* ===================== ВХІД ===================== */
+function nameDialog(){
+ const d=$('#dlg2');
+ d.innerHTML=`<form class="form" id="nf"><h2>Вітаємо!</h2><p class="note" style="margin:0">Вкажіть, будь ласка, ім’я та клас — учитель бачитиме, коли ви займалися і з яким результатом.</p>
+ <label>Ім’я та прізвище<input id="n_name" required maxlength="60" autocomplete="name" value="${esc(ME&&!ME.teacher?ME.name:'')}"></label>
+ <label>Клас / група<input id="n_cls" maxlength="20" placeholder="напр. 8-Б" value="${esc(ME&&!ME.teacher?ME.cls:'')}"></label>
+ <div class="dfoot"><button class="btn p" type="submit">Почати</button>${B.mode!=='claude'||TEACH?`<button class="btn g" type="button" id="iamT">Я вчитель</button>`:''}</div></form>`;
+ showD(d);
+ $('#nf').onsubmit=e=>{e.preventDefault();ME={name:$('#n_name').value.trim(),cls:$('#n_cls').value.trim()};LS.set('me',ME);closeD(d);updWho();logOpen()};
+ $('#iamT')?.addEventListener('click',()=>{if(TEACH){ME={name:'Вчитель',teacher:true};LS.set('me',ME);closeD(d);updWho();refreshAll();return}teacherLogin()});
+}
+function teacherLogin(){
+ const d=$('#dlg2');const local=B.mode==='local',havePin=!!LS.get('tpin',null);
+ d.innerHTML=`<form class="form" id="pf"><h2>Вхід для вчителя</h2>
+ <p class="note" style="margin:0">${B.mode==='script'?'Введіть PIN, вказаний у налаштуваннях Google Apps Script.':havePin?'Введіть ваш PIN.':'Придумайте PIN для режиму вчителя на цьому пристрої.'}</p>
+ <label>PIN<input id="p_pin" type="password" required inputmode="numeric" autocomplete="off"></label>
+ <div class="dfoot"><button class="btn p" type="submit">Увійти</button><button class="btn g" type="button" data-close2>Скасувати</button></div></form>`;
+ showD(d);
+ d.querySelector('[data-close2]').onclick=()=>{closeD(d);if(!ME)nameDialog()};
+ $('#pf').onsubmit=async e=>{e.preventDefault();const pin=$('#p_pin').value;let ok=false;
+  if(local){const h=LS.get('tpin',null);if(!h){LS.set('tpin',pin);ok=true}else ok=h===pin}
+  else{ok=await B.checkPin(pin);if(ok){B.pin=pin;sessionStorage.setItem('dv_pin',pin)}}
+  if(!ok){$('#p_pin').classList.add('bad');toast('Неправильний PIN');return}
+  sessionStorage.setItem('dv_tl','1');TEACH=true;ME={name:'Вчитель',teacher:true};LS.set('me',ME);closeD(d);updWho();refreshAll();location.hash='teacher'};
+}
+function updWho(){$('#who').textContent=ME?(ME.teacher?'Вчитель':ME.name+(ME.cls?' · '+ME.cls:'')):'Увійти';$('#tabT').hidden=!TEACH}
+let opened=false;
+function logOpen(){if(opened||!ME||ME.teacher)return;opened=true;B.log({type:'open'})}
+
+/* ===================== НАВІГАЦІЯ ===================== */
+function route(){
+ let v=(location.hash||'#table').slice(1);if(!['table','train','teacher'].includes(v))v='table';
+ if(v==='teacher'&&!TEACH)v='table';
+ VIEW=v;$$('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+ $('#v-table').hidden=v!=='table';$('#v-train').hidden=v!=='train';$('#v-teacher').hidden=v!=='teacher';
+ $('#hero').hidden=v!=='table';$('#selbar').hidden=v==='teacher';
+ if(v!=='train')stopRun();
+ if(v==='train'&&!RUN){$('#trRun').hidden=true;$('#trSetup').hidden=false;renderTrainSetup()}
+ if(v==='teacher')renderTeacher();
+}
+function refreshAll(){rebuild();renderChips();renderTable();saveSel();updWho();if(VIEW==='train'&&!RUN)renderTrainSetup();if(VIEW==='teacher')renderTeacher();route()}
+
+/* ===================== ПОДІЇ ===================== */
+document.addEventListener('click',e=>{
+ const t=e.target;
+ const s=t.closest('[data-say]');if(s){e.preventDefault();e.stopPropagation();say(s.dataset.say);return}
+ const o=t.closest('[data-open]');if(o){openVerb(o.dataset.open);return}
+ const ed=t.closest('[data-edit]');if(ed){editVerb(ed.dataset.edit);return}
+ if(t.closest('[data-close]')){closeD(t.closest('dialog'));return}
+ const g=t.closest('[data-g]');if(g){const k=g.dataset.g;if(GF.size===GROUPS.length){GF=new Set([k])}else if(GF.has(k)&&GF.size===1){GF=new Set(GROUPS.map(x=>x.k))}else{GF.has(k)?GF.delete(k):GF.add(k)}renderChips();renderTable();return}
+ const sg=t.closest('[data-selgroup]');if(sg){const q=N($('#q').value);const list=VERBS.filter(v=>v.g===sg.dataset.selgroup&&(!q||match(v,q)));const all=list.every(v=>SEL.has(v.id));list.forEach(v=>all?SEL.delete(v.id):SEL.add(v.id));saveSel();renderTable();return}
+ const ts=t.closest('[data-togsel]');if(ts){const id=ts.dataset.togsel;SEL.has(id)?SEL.delete(id):SEL.add(id);saveSel();renderTable();openVerb(id);return}
+ const sr=t.closest('[data-src]');if(sr){TR.src=sr.dataset.src;renderTrainSetup();return}
+ const lv=t.closest('[data-lv]');if(lv){const L=LEVELS.find(x=>x.k==+lv.dataset.lv);TR.lv=L.k;TR.f=[...L.f];renderTrainSetup();return}
+ const fd=t.closest('[data-fld]');if(fd){const k=fd.dataset.fld;TR.f=TR.f.includes(k)?TR.f.filter(x=>x!==k):[...TR.f,k];TR.lv=0;renderTrainSetup();return}
+ const md=t.closest('[data-mode]');if(md){startMode(md.dataset.mode);return}
+ const tt=t.closest('[data-tt]');if(tt){TT=tt.dataset.tt;renderTeacher();return}
+ const rs=t.closest('[data-reset]');if(rs){B.resetVerb(rs.dataset.reset).then(()=>{toast('Готово');refreshAll()}).catch(err=>toast('Помилка: '+(err?.message||err)));return}
+ const ds=t.closest('[data-delset]');if(ds){B.delSet(ds.dataset.delset).then(()=>{toast('Набір видалено');renderTeacher()}).catch(err=>toast('Помилка: '+(err?.message||err)));return}
+ const ls=t.closest('[data-loadset]');if(ls){const s=SETS.find(x=>x.id===ls.dataset.loadset);if(s){SEL=new Set(s.verbs);saveSel();location.hash='table';renderTable();toast('Дієслова набору позначено в таблиці')}return}
+});
+document.addEventListener('change',e=>{const c=e.target.closest('[data-sel]');if(c){c.checked?SEL.add(c.dataset.sel):SEL.delete(c.dataset.sel);saveSel()}});
+$('#q').addEventListener('input',()=>{clearTimeout(renderTable.h);renderTable.h=setTimeout(renderTable,120)});
+$('#selTrain').onclick=()=>{TR.src='sel';LS.set('tr',TR);location.hash='train';route()};
+$('#selClear').onclick=()=>{SEL.clear();saveSel();renderTable()};
+$('#trBack').onclick=backToSetup;
+$('#who').onclick=()=>{if(ME?.teacher&&TEACH){location.hash='teacher';return}nameDialog()};
+$$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)closeD(d)}));
+window.addEventListener('hashchange',route);
+addEventListener('claude:export',e=>e.detail.setRows('#tbl',VERBS.map(v=>{const c=C(v);return {'Група':GROUPS.find(g=>g.k===v.g).n,'Інфінітив':dispInf(v),'Переклад':v.uk,'Präsens':c.pres[2],'Präteritum':v.pt,'Perfekt':perfStr(v),'Konjunktiv I':c.k1[2],'Konjunktiv II':v.k2,'Imperativ':c.imp?c.imp.du+'!':'—','Керування':v.rek}})));
+
+/* ===================== СТАРТ ===================== */
+rebuild();renderChips();renderTable();saveSel();updWho();route();
+$('#status').textContent='Підключення…';
+B.ready=(async()=>{
+ await B.init();
+ await B.loadShared();
+ refreshAll();
+ $('#status').textContent=B.mode==='claude'?'Дані синхронізуються для всіх учнів.':B.mode==='script'?(B.offline?'Немає інтернету: заняття запишуться в журнал, коли зв’язок з’явиться.':'Підключено до Google Таблиці.'):'Автономний режим: журнал і правки зберігаються лише на цьому пристрої.';
+ B.flush();addEventListener('online',()=>B.flush());
+ if(TEACH&&B.mode==='claude'&&!ME){ME={name:'Вчитель',teacher:true};LS.set('me',ME);updWho()}
+ if(!ME)nameDialog();else logOpen();
+})();
+}
+</script>
+<script>
+if('serviceWorker' in navigator && location.protocol==='https:'){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+</script>
+</body>
+</html>
