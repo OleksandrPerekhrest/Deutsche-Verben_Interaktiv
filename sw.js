@@ -1,6 +1,6 @@
 // Робота без інтернету: файли програми зберігаються на пристрої.
 // Спершу береться свіжа версія з мережі (щоб оновлення одразу доходили), без мережі — збережена.
-const CACHE = 'verben-v1';
+const CACHE = 'verben-v2';
 const CORE = ['./', './index.html', './config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -24,7 +24,8 @@ self.addEventListener('fetch', e => {
     })));
     return;
   }
-  e.respondWith(fetch(req).then(res => {
+  // cache:'no-cache' — браузер щоразу перевіряє на сервері, чи файл не змінився (оновлення доходять одразу)
+  e.respondWith(fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' }).then(res => {
     if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return res;
   }).catch(() => caches.match(req, { ignoreSearch: true }).then(hit => hit || caches.match('./index.html'))));
